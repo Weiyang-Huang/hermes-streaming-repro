@@ -1,0 +1,322 @@
+[
+ {
+  "video_id": 1309,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/275.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is she gesturing towards with her hand?",
+    "answer": "The sculpture behind them.",
+    "choices": [
+     "The sculpture behind them.",
+     "The sunset visible through the window.",
+     "The flower arrangement on the table.",
+     "The table in front of them."
+    ],
+    "end_time": 49.22
+   }
+  ]
+ },
+ {
+  "video_id": 569,
+  "video_path": "/data/ovobench/videos/youcook2/3meb_5kcPFg.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before roughly chop garlic and peppers and add them to the bowl",
+    "answer": "pour olive oil on shrimp",
+    "choices": [
+     "pour some olive oil on the kabob",
+     "pour olive oil on shrimp",
+     "cut up some onions and peppers into squares",
+     "skewer the vegetables and shrimps"
+    ],
+    "end_time": 75
+   }
+  ]
+ },
+ {
+  "video_id": 1037,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/17.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What color and texture does the ball have?",
+    "answer": "The ball is white with black patches and has a smooth texture.",
+    "choices": [
+     "The ball is white with black patches and has a smooth texture.",
+     "The ball is red with white stripes and has a rough texture.",
+     "The ball is green with purple swirls and has a soft texture.",
+     "The ball is blue with yellow stars and has a bumpy texture."
+    ],
+    "end_time": 125.12
+   }
+  ]
+ },
+ {
+  "video_id": 207,
+  "video_path": "/data/ovobench/videos/OpenEQA/036-hm3d-rJhMRvNn4DS.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "what color is the tripod?",
+    "answer": "Black",
+    "choices": [
+     "White",
+     "Black",
+     "Silver",
+     "Blue"
+    ],
+    "end_time": 95
+   }
+  ]
+ },
+ {
+  "video_id": 1112,
+  "video_path": "/data/ovobench/videos/Ego4D/video/09b7cb24-5d39-47ef-bf45-1ae0284abdb6.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is the person planning to do with the soil from the bag?",
+    "answer": "The person is preparing to plant something, likely in the pots using the soil from the bag.",
+    "choices": [
+     "The person is preparing to plant something, likely in the pots using the soil from the bag.",
+     "The individual intends to spread the soil evenly over the garden plot to provide a nutritious bed for new seeds.",
+     "The individual is set to use the soil to create a new layer in their compost pile, helping to balance the mixture of organic waste.",
+     "The person plans to fill a large planter with the soil to grow a variety of herbs for their kitchen."
+    ],
+    "end_time": 289.23
+   }
+  ]
+ },
+ {
+  "video_id": 446,
+  "video_path": "/data/ovobench/videos/OpenEQA/024-hm3d-c3WKCnkEdha.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where is the microwave?",
+    "answer": "Unable to answer",
+    "choices": [
+     "In the cabinet",
+     "On the table",
+     "Unable to answer",
+     "On the counter"
+    ],
+    "end_time": 24
+   }
+  ]
+ },
+ {
+  "video_id": 1437,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/243.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What are the words on the apron?",
+    "answer": "Vitamix",
+    "choices": [
+     "Ninja",
+     "Breville",
+     "Vitamix",
+     "Cuisinart"
+    ],
+    "end_time": 107.05
+   }
+  ]
+ },
+ {
+  "video_id": 919,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/19.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is this person holding in his hand?",
+    "answer": "black belt",
+    "choices": [
+     "black bag",
+     "black book",
+     "black belt",
+     "black box"
+    ],
+    "end_time": 390.83
+   }
+  ]
+ },
+ {
+  "video_id": 766,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/107.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Which of the players ran ahead?",
+    "answer": "The player in blue.",
+    "choices": [
+     "The player in white.",
+     "The player in blue.",
+     "The player in green.",
+     "They run just as fast"
+    ],
+    "end_time": 5.02
+   }
+  ]
+ },
+ {
+  "video_id": 1212,
+  "video_path": "/data/ovobench/videos/Ego4D/video/e1fa5de2-eb21-41a3-85b3-882a3652df42.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What action is being done to the tire?",
+    "answer": "He is pressing down on the tire to check its firmness.",
+    "choices": [
+     "She is lubricating the tire to improve performance.",
+     "They are rotating the tire to maintain even wear.",
+     "He is adjusting the alignment of the tire for better handling.",
+     "He is pressing down on the tire to check its firmness."
+    ],
+    "end_time": 210.93
+   }
+  ]
+ },
+ {
+  "video_id": 531,
+  "video_path": "/data/ovobench/videos/hirest/38H8OKlNA9g_55_178.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before add more wood chips if required",
+    "answer": "check the filling status of charcoal",
+    "choices": [
+     "check the filling status of charcoal",
+     "check the temperature between the correct degree",
+     "close the box after filling",
+     "ensure air can get around the wood"
+    ],
+    "end_time": 31
+   }
+  ]
+ },
+ {
+  "video_id": 1067,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/97.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What kind of material seems to be on the ground around the structure?",
+    "answer": "Grass and soil.",
+    "choices": [
+     "Concrete and asphalt",
+     "Sand and pebbles",
+     "Grass and soil.",
+     "Leaves and small branches"
+    ],
+    "end_time": 192.23
+   }
+  ]
+ },
+ {
+  "video_id": 215,
+  "video_path": "/data/ovobench/videos/OpenEQA/004-hm3d-66seV3BWPoX.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Is this home in the suburbs?",
+    "answer": "No, the home is not in the suburbs.",
+    "choices": [
+     "No, the home is not in the suburbs.",
+     "Yes, the home is in the suburbs."
+    ],
+    "end_time": 100
+   }
+  ]
+ },
+ {
+  "video_id": 1159,
+  "video_path": "/data/ovobench/videos/Ego4D/video/474d78c1-5350-4271-828c-c68687bc7651.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is the person planning to do with the sponge?",
+    "answer": "The person is preparing to clean with the sponge.",
+    "choices": [
+     "The person is going to use the sponge for an art project.",
+     "The person intends to wash dishes with the sponge.",
+     "The person is preparing to clean with the sponge.",
+     "The person plans to use the sponge for bathing."
+    ],
+    "end_time": 224.37
+   }
+  ]
+ },
+ {
+  "video_id": 456,
+  "video_path": "/data/ovobench/videos/OpenEQA/029-hm3d-mv2HUxq3B53.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Is the television turned on or off?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "The television is turned off."
+    ],
+    "end_time": 74
+   }
+  ]
+ },
+ {
+  "video_id": 1416,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/118.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What date is the event taking place?",
+    "answer": "Sep-16-2023",
+    "choices": [
+     "09-18-2023",
+     "SEPT 16, 2023",
+     "Sep-16-2023",
+     "08-29-2023"
+    ],
+    "end_time": 630.7
+   }
+  ]
+ },
+ {
+  "video_id": 925,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/203.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is this monkey holding in his hand?",
+    "answer": "A glass full of milk.",
+    "choices": [
+     "fork.",
+     "white bowl.",
+     "Empty glass.",
+     "A glass full of milk."
+    ],
+    "end_time": 540.47
+   }
+  ]
+ },
+ {
+  "video_id": 674,
+  "video_path": "/data/ovobench/videos/Ego4D/video/aef3563d-4a20-4283-a97b-e51e4836c11d.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Which box are you holding?",
+    "answer": "Second from the left",
+    "choices": [
+     "First from the left",
+     "Second from the left",
+     "Third from the left",
+     "The outermost box"
+    ],
+    "end_time": 211.82999999999998
+   }
+  ]
+ }
+]
