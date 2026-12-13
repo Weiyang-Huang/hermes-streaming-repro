@@ -1,0 +1,30 @@
+============================================================
+EVALUATION RESULTS (OVOBench)
+============================================================
+#Samples: 225
+Average qa_acc: 58.22
+save_dir: results/qwen2.5_vl_7b/ovobench/fps0.5-kv6000
+
+============================================================
+TASK-SPECIFIC ACCURACY (OVOBench)
+============================================================
+ACR (Action Recognition): 72.00% (n=25)
+ATR (Attribute Recognition (AR)): 60.00% (n=25)
+OJR (Object Recognition (OR)): 76.00% (n=25)
+STU (Spatial Understanding (SU)): 36.00% (n=25)
+OCR: 84.00% (n=25)
+FPD (Future Prediction (FP)): 64.00% (n=25)
+EPM (Episodic Memory): 44.00% (n=25)
+HLD (Hallucination Detection): 28.00% (n=25)
+ASI (Action Sequence Inference): 60.00% (n=25)
+
+============================================================
+MAJOR CATEGORY ACCURACY
+============================================================
+Real-Time Visual Perception: 65.33% (n=150)
+  - Includes: ACR, ATR, OJR, STU, OCR, FPD
+Backward Tracing: 44.00% (n=75)
+  - Includes: EPM, HLD, ASI
+============================================================
+
+%Errors: 0.00

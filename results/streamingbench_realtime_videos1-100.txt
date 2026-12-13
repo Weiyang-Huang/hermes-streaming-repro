@@ -1,0 +1,23 @@
+============================================================
+EVALUATION RESULTS (StreamingBench)
+============================================================
+#Samples: 502
+Average qa_acc: 66.33
+save_dir: results/qwen2.5_vl_7b/streamingbench/fps0.5-kv6000
+
+============================================================
+TASK-SPECIFIC ACCURACY (StreamingBench)
+============================================================
+Action Recognition: 71.14% (n=149)
+Attribute Recognition: 80.56% (n=36)
+Object Recognition: 73.53% (n=102)
+Spatial Understanding: 66.67% (n=3)
+Event Understanding: 72.00% (n=25)
+Text-Rich Understanding: 90.00% (n=20)
+Counting: 46.75% (n=154)
+Causal Reasoning: 100.00% (n=9)
+Clips Summarize: 100.00% (n=2)
+Prospective Reasoning: 100.00% (n=2)
+============================================================
+
+%Errors: 0.00
