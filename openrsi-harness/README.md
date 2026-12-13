@@ -19,6 +19,8 @@ original KV entries plus HERMES's unchanged mean-summary slot.
 | `add_dev_configs.py` | Adds the `ovobench_dev` and `ovobench_devmini` datasets to `video_qa/run_infer.py`. |
 | `data/ovobench/ovobench_dev108.json` | OVO-Bench real-time + backward-tracing dev set: 12 questions per task, 9 tasks, 108 questions. Entries are copied verbatim from HERMES's `data/ovobench/ovobench_realtime_backeward.json`. |
 | `data/ovobench/ovobench_devmini18.json` | 2 questions per task (18 questions), for quick smoke tests. |
+| `data/ovobench/ovobench_judge225.json` | Judge (scoring) set: 25 questions per task, 9 tasks, 225 questions, 173 videos, drawn from the same HERMES file. It shares no video with the dev set and no question with the public seed-0 subset. In the task it is given to the Judge only and is never placed in the agent's workspace. |
+| `check_judge_set.py` | Recomputes the exclusions from public files and checks the Judge set (verbatim entries, 25 distinct per task, no dev video, no seed-0 question). |
 | `test_policy_guard.py` | CPU tests: the default policy passes; cheating policies and synthesized caches are rejected. |
 
 ## The guard
@@ -62,10 +64,16 @@ python video_qa/run_infer.py --num_chunks 2 --model qwen2.5_vl_7b --dataset ovob
 If you use `tools/fix_annotations.py` from this repository, apply it to the two dev files
 as well, so their video paths point at your local copies.
 
+## Judge set eligibility
+
+After excluding every video used by the dev set and every question in the seed-0 subset, the
+questions left per task are: ACR 49, ATR 66, OJR 107, STU 115, OCR 87, FPD 47, EPM 201, HLD 122,
+ASI 111. Every task has at least 25. `python check_judge_set.py` reproduces these numbers.
+
 ## Checks so far (2 × A100 80GB)
 
 - With the guard and the default policy, predictions were identical to unpatched HERMES
   on all 18 devmini questions.
-- A full run over a 225-question OVO-Bench set performed 801 guarded compressions with no
-  violations.
-- Default policy on the dev set: 64.8% accuracy (108 questions, 59 minutes).
+- A full run over the Judge set performed 801 guarded compressions with no violations.
+- Default policy: 64.8% on the dev set (108 questions, 59 minutes) and 57.8% on the Judge set
+  (225 questions, 2 h 35 min).

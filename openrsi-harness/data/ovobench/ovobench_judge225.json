@@ -1,0 +1,4036 @@
+[
+ {
+  "video_id": 1305,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/116.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is she doing?",
+    "answer": "She is fixing her hair.",
+    "choices": [
+     "She is eating food.",
+     "She is ordering.",
+     "She is fixing her hair.",
+     "She is driving the car."
+    ],
+    "end_time": 1128.4
+   }
+  ]
+ },
+ {
+  "video_id": 584,
+  "video_path": "/data/ovobench/videos/youcook2/ysUibvVCpP8.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before take the shrimp and cut it into two halves",
+    "answer": "mix 2 tbsp of chili garlic sauce with the hoisin and keep it aside",
+    "choices": [
+     "add rice noodles on top and roll it without breaking and fold the spring roll",
+     "repeat the process for all the other rolls and serve",
+     "mix 2 tbsp of chili garlic sauce with the hoisin and keep it aside",
+     "place the shrimp lettuce cucumber coriander sauce carrots red pepper and crab meat on the rice paper"
+    ],
+    "end_time": 222
+   }
+  ]
+ },
+ {
+  "video_id": 1047,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/53.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What shape is the piece of bread on the plate?",
+    "answer": "The piece of bread is shaped like a bone.",
+    "choices": [
+     "The piece of bread is shaped like a bone.",
+     "The piece of bread is shaped like a star.",
+     "The piece of bread is shaped like a circle.",
+     "The piece of bread is shaped like a triangle."
+    ],
+    "end_time": 907.91
+   }
+  ]
+ },
+ {
+  "video_id": 40,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/7bf24899-4a05-46d4-b47d-36ce045643d8.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "where was the water bottle before I squeezed it?",
+    "answer": "on the table",
+    "choices": [
+     "on the chair",
+     "on the table",
+     "under the table",
+     "beside the chair"
+    ],
+    "end_time": 263
+   }
+  ]
+ },
+ {
+  "video_id": 1137,
+  "video_path": "/data/ovobench/videos/Ego4D/video/b5bd7bfa-271f-4237-ac6e-f42348adc2a4.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do?",
+    "answer": "The person is about to spin the wheel.",
+    "choices": [
+     "The person is about to spin the wheel.",
+     "The person is about to draw a card.",
+     "The person is about to roll the dice.",
+     "The person is about to toss the coin."
+    ],
+    "end_time": 171.8
+   }
+  ]
+ },
+ {
+  "video_id": 307,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/6e73e4ca-d147-40ea-8587-035e8f2850c7.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Did I move the ruler one last time?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "no"
+    ],
+    "end_time": 1130
+   }
+  ]
+ },
+ {
+  "video_id": 1406,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/192.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What are the words on this microphone?",
+    "answer": "CHAMPIONS",
+    "choices": [
+     "CHAMPIONS",
+     "WINNERS",
+     "LEADERS",
+     "VICTORS"
+    ],
+    "end_time": 570.33
+   }
+  ]
+ },
+ {
+  "video_id": 962,
+  "video_path": "/data/ovobench/videos/Ego4D/video/7a0cbfad-7cb3-44bd-9f0a-926faf5b3479.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is being washed in the sink?",
+    "answer": "A glass.",
+    "choices": [
+     "A plastic basin",
+     "A white bowl.",
+     "A glass.",
+     "A Black cutting board"
+    ],
+    "end_time": 166.13
+   }
+  ]
+ },
+ {
+  "video_id": 745,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/258.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Which hand is the person holding the baby with?",
+    "answer": "The person is holding the baby with both hands.",
+    "choices": [
+     "The person is holding the baby with their left hand.",
+     "The person is cradling the baby against their chest with one hand supporting the head.",
+     "The person is holding the baby with both hands.",
+     "The person is holding the baby with their right hand."
+    ],
+    "end_time": 139.66
+   }
+  ]
+ },
+ {
+  "video_id": 1218,
+  "video_path": "/data/ovobench/videos/Ego4D/video/80c835c8-d7ec-4c6d-b1af-58315c333cbf.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is he adjusting?",
+    "answer": "adjusting the brakes of his motorcycle.",
+    "choices": [
+     "adjusting the brakes of his motorcycle.",
+     "adjusting the Front wheel screw.",
+     "adjusting the thermostat in his home.",
+     "adjusting the headset on his bicycle."
+    ],
+    "end_time": 140.87
+   }
+  ]
+ },
+ {
+  "video_id": 487,
+  "video_path": "/data/ovobench/videos/COIN/vZitG-lUUiY.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before prepare seasonings and side dishes",
+    "answer": "prepare meat",
+    "choices": [
+     "string together",
+     "roast ingredients",
+     "prepare meat"
+    ],
+    "end_time": 41
+   }
+  ]
+ },
+ {
+  "video_id": 1022,
+  "video_path": "/data/ovobench/videos/Ego4D/video/c984e958-2f3a-4260-b155-d59a443350bf.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the material of the container being handled?",
+    "answer": "The container is made of transparent plastic.",
+    "choices": [
+     "The container is made of glass.",
+     "The container is made of transparent plastic.",
+     "The container is made of translucent plastic.",
+     "The container is made of metal."
+    ],
+    "end_time": 159.6
+   }
+  ]
+ },
+ {
+  "video_id": 101,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/1c597fc1-7bd0-4325-abbc-645e3ec71866.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "How many rolls of paper towel did I cut",
+    "answer": "one",
+    "choices": [
+     "two",
+     "one",
+     "three",
+     "four"
+    ],
+    "end_time": 325
+   }
+  ]
+ },
+ {
+  "video_id": 1141,
+  "video_path": "/data/ovobench/videos/Ego4D/video/c984e958-2f3a-4260-b155-d59a443350bf.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do?",
+    "answer": "The person is going to open a drawer.",
+    "choices": [
+     "The person is going to turn on the light.",
+     "The person is about to pick up a book.",
+     "The person is going to open a drawer.",
+     "The person is going to drink a cup of coffee."
+    ],
+    "end_time": 32.03
+   }
+  ]
+ },
+ {
+  "video_id": 460,
+  "video_path": "/data/ovobench/videos/OpenEQA/037-hm3d-FnSn2KSrALj.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "what is between the lamp and the side table in the bedroom?",
+    "answer": "Unable to answer",
+    "choices": [
+     "plant",
+     "Unable to answer",
+     "nothing",
+     "picture frame"
+    ],
+    "end_time": 20
+   }
+  ]
+ },
+ {
+  "video_id": 1405,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/192.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the winning amount mentioned?",
+    "answer": "WIN $2,260,831",
+    "choices": [
+     "WIN $2,848,500",
+     "WIN $1,754,920",
+     "WIN $3,105,672",
+     "WIN $2,260,831"
+    ],
+    "end_time": 151.33
+   }
+  ]
+ },
+ {
+  "video_id": 815,
+  "video_path": "/data/ovobench/videos/YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=3.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What did I broke?",
+    "answer": "Crocks.",
+    "choices": [
+     "Crocks.",
+     "Gourds.",
+     "Bamboos.",
+     "Rock."
+    ],
+    "end_time": 605
+   }
+  ]
+ },
+ {
+  "video_id": 717,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/187.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is the orientation of the footballs relative to the man?",
+    "answer": "The footballs are to the man's right.",
+    "choices": [
+     "The footballs are to the man's left.",
+     "The footballs are in the man's hand.",
+     "The footballs are in front of the man.",
+     "The footballs are to the man's right."
+    ],
+    "end_time": 322.07
+   }
+  ]
+ },
+ {
+  "video_id": 1285,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/256.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is she doing?",
+    "answer": "She is drinking water.",
+    "choices": [
+     "She is drinking water.",
+     "She is working with computer.",
+     "She is reading a book.",
+     "She is doing a deadlift."
+    ],
+    "end_time": 125.75
+   }
+  ]
+ },
+ {
+  "video_id": 580,
+  "video_path": "/data/ovobench/videos/youcook2/PQ97HXmsFR0.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do after now add the rolls into the hot oil and cook for 6- 8minutes until they are light golden brown",
+    "answer": "once the rolls turn brown remove and place them on a plate with paper towels and serve",
+    "choices": [
+     "put the mixture on edge roll and fold it tucking in edges and at the end spread corn starch mixture",
+     "once it is done remove from the microwave and stir it around to mix the ingredients",
+     "once the rolls turn brown remove and place them on a plate with paper towels and serve",
+     "broccoli slaw in a bowl add 1 tbsp peanut oil grated ginger chopped green onions and 2 tsps chopped garlic"
+    ],
+    "end_time": 458
+   }
+  ]
+ },
+ {
+  "video_id": 1013,
+  "video_path": "/data/ovobench/videos/Ego4D/video/f801d038-60b9-4957-bd9d-87263202cbb7.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What decoration is on the pot on the right?",
+    "answer": "The pot on the right features a diamond pattern.",
+    "choices": [
+     "The pot on the right features a diamond pattern.",
+     "The pot on the right is decorated with stripes.",
+     "The pot on the right features polka dot-like pattern.",
+     "The pot on the right displays a geometric pattern."
+    ],
+    "end_time": 78.1
+   }
+  ]
+ },
+ {
+  "video_id": 259,
+  "video_path": "/data/ovobench/videos/OpenEQA/033-hm3d-vd3HHTEpmyA.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "where can I keep a new ironed shirt?",
+    "answer": "in the closet with other shirts.",
+    "choices": [
+     "on the table in the bedroom",
+     "on the dresser in the bedroom",
+     "on the dresser in the bathroom",
+     "in the closet with other shirts."
+    ],
+    "end_time": 28
+   }
+  ]
+ },
+ {
+  "video_id": 1118,
+  "video_path": "/data/ovobench/videos/Ego4D/video/44045866-ed5e-4758-a136-10cc3719f75b.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is the person about to do with the knife?",
+    "answer": "The person is about to pick up the knife.",
+    "choices": [
+     "The person is about to use the knife to cut a piece of fruit.",
+     "The person is about to clean the knife after finishing their meal.",
+     "The person is about to pick up the knife.",
+     "The person is about to hand the knife to someone else."
+    ],
+    "end_time": 290.67
+   }
+  ]
+ },
+ {
+  "video_id": 346,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/37440fa1-f1a7-4781-b89b-e0dd385af2eb.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where did i put the plywood?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "on the table",
+     "on the floor",
+     "beside the stares"
+    ],
+    "end_time": 337
+   }
+  ]
+ },
+ {
+  "video_id": 1323,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/16.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the label at the top of this brand?",
+    "answer": "15",
+    "choices": [
+     "STARBUCKS",
+     "15",
+     "16",
+     "ADWEEK"
+    ],
+    "end_time": 37.4
+   }
+  ]
+ },
+ {
+  "video_id": 881,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/68.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "How many motorcycles are visible in the area?",
+    "answer": "Two motorcycles are visible.",
+    "choices": [
+     "Two motorcycles are visible.",
+     "Three motorcycles are visible.",
+     "Four motorcycles are visible.",
+     "One motorcycle is visible."
+    ],
+    "end_time": 288.47
+   }
+  ]
+ },
+ {
+  "video_id": 733,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/269.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is written on the white paper?",
+    "answer": "'100ml DI' and '30mg Indigo Carmine'",
+    "choices": [
+     "'200ml DI' and '40mg Erythrosine'",
+     "'50ml DI' and '10mg Indocyanine Green'",
+     "'150ml DI' and '20mg Methylene Blue'",
+     "'100ml DI' and '30mg Indigo Carmine'"
+    ],
+    "end_time": 123.74
+   }
+  ]
+ },
+ {
+  "video_id": 1267,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/129.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is the person in the white outfit doing?",
+    "answer": "The person is sniping the enemy opposite.",
+    "choices": [
+     "The individual is walking briskly.",
+     "The person is tiptoeing quietly.",
+     "The person is jogging energetically.",
+     "The person is sniping the enemy opposite."
+    ],
+    "end_time": 280.85
+   }
+  ]
+ },
+ {
+  "video_id": 611,
+  "video_path": "/data/ovobench/videos/star/WRW74.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What happened before the person held the dish?",
+    "answer": "Opened the box.",
+    "choices": [
+     "Threw the clothes.",
+     "Opened the box.",
+     "Put down the box.",
+     "Opened the refrigerator."
+    ],
+    "end_time": 19
+   }
+  ]
+ },
+ {
+  "video_id": 1071,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/62.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What color is the helmet he's wearing?",
+    "answer": "The helmet is black.",
+    "choices": [
+     "The helmet is white.",
+     "The helmet is yellow.",
+     "The helmet is black.",
+     "The helmet is grey."
+    ],
+    "end_time": 6.27
+   }
+  ]
+ },
+ {
+  "video_id": 244,
+  "video_path": "/data/ovobench/videos/OpenEQA/000-hm3d-BFRyYbPCCPE.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "What color is the staircase railing?",
+    "answer": "Brown",
+    "choices": [
+     "Brown",
+     "Gray",
+     "Black",
+     "White"
+    ],
+    "end_time": 91
+   }
+  ]
+ },
+ {
+  "video_id": 1120,
+  "video_path": "/data/ovobench/videos/Ego4D/video/4921fa23-9b0a-4bed-b6d0-2255e9615132.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person going to do next with the prepared items?",
+    "answer": "The person is going to trim the dough into smaller pieces.",
+    "choices": [
+     "The person is going to add toppings to the dough.",
+     "The person is going to bake the dough in the oven.",
+     "The person is going to cover the dough to let it rise.",
+     "The person is going to trim the dough into smaller pieces."
+    ],
+    "end_time": 232.73
+   }
+  ]
+ },
+ {
+  "video_id": 396,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/bccc3bde-d9b2-4edb-9b1f-a3f42dd07b3e.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "How many dough portions did I cut?",
+    "answer": "Unable to answer",
+    "choices": [
+     "two",
+     "Unable to answer",
+     "four",
+     "six"
+    ],
+    "end_time": 419
+   }
+  ]
+ },
+ {
+  "video_id": 1403,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/94.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "Which player is shooting?",
+    "answer": "2",
+    "choices": [
+     "23",
+     "2",
+     "33",
+     "9"
+    ],
+    "end_time": 141.24
+   }
+  ]
+ },
+ {
+  "video_id": 895,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/111.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What type of fruit is visible in the penguin's hands?",
+    "answer": "Grapes",
+    "choices": [
+     "Apple",
+     "Grapes",
+     "Banana",
+     "Orange"
+    ],
+    "end_time": 76.92
+   }
+  ]
+ },
+ {
+  "video_id": 760,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/1.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What's right above the pot?",
+    "answer": "The cook's hands are directly above the pot.",
+    "choices": [
+     "A shelf with spices is situated just above the pot.",
+     "A ladle is hanging right above the pot.",
+     "The kitchen lamp is positioned directly above the pot.",
+     "The cook's hands are directly above the pot."
+    ],
+    "end_time": 107.84
+   }
+  ]
+ },
+ {
+  "video_id": 1226,
+  "video_path": "/data/ovobench/videos/Ego4D/video/1b2f1101-b3d9-4be5-bc92-393c983be9b4.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is he doing?",
+    "answer": "take out screws.",
+    "choices": [
+     "carry small parts.",
+     "take out screws.",
+     "tape the bag.",
+     "organize bolts."
+    ],
+    "end_time": 135.47
+   }
+  ]
+ },
+ {
+  "video_id": 558,
+  "video_path": "/data/ovobench/videos/youcook2/luDzsPatsGw.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before mix sea salt pepper and spices",
+    "answer": "wipe the foie gras",
+    "choices": [
+     "place the tray in the oven",
+     "dip the foie gras in the powder and place them in a deep pan",
+     "wipe the foie gras",
+     "pour some warm water in a baking tray"
+    ],
+    "end_time": 194
+   }
+  ]
+ },
+ {
+  "video_id": 1100,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/255.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the hairstyle of the person holding an ice cream?",
+    "answer": "The person has long hair tied in a bun.",
+    "choices": [
+     "The person has long hair tied in a bun.",
+     "The person has short curly hair.",
+     "The person has medium-length hair with bangs.",
+     "The person has wavy hair styled in a braid."
+    ],
+    "end_time": 433.33
+   }
+  ]
+ },
+ {
+  "video_id": 52,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/f04e8671-a8f1-4bf8-965b-38f45679ac0a.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "How many wooden sticks did I hold?",
+    "answer": "two",
+    "choices": [
+     "two",
+     "three",
+     "four",
+     "five"
+    ],
+    "end_time": 410
+   }
+  ]
+ },
+ {
+  "video_id": 1188,
+  "video_path": "/data/ovobench/videos/Ego4D/video/c60dc185-49ca-42c2-8ba1-be359bcfb57b.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person preparing to do?",
+    "answer": "The person is preparing to clean the flowers.",
+    "choices": [
+     "The person is preparing to water the flowers.",
+     "The person is preparing to clean the flowers.",
+     "The person is preparing to arrange the flowers.",
+     "The person is preparing to prune the flowers."
+    ],
+    "end_time": 107.87
+   }
+  ]
+ },
+ {
+  "video_id": 401,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/4ba774a8-cd2a-4889-9971-cc91f5c1afd4.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where did I put the tissue?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "fridge",
+     "bowl",
+     "cupboard"
+    ],
+    "end_time": 355
+   }
+  ]
+ },
+ {
+  "video_id": 1347,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/49.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is written on this bottle?",
+    "answer": "Laxative",
+    "choices": [
+     "ladylee Milk",
+     "Laxative",
+     "Painkiller",
+     "Antibiotic"
+    ],
+    "end_time": 308.17
+   }
+  ]
+ },
+ {
+  "video_id": 903,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/181.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What are these two people holding?",
+    "answer": "Silver round medal",
+    "choices": [
+     "Black Camera",
+     "Silver round medal",
+     "Football",
+     "Platinum round medal"
+    ],
+    "end_time": 903.32
+   }
+  ]
+ },
+ {
+  "video_id": 736,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/135.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Is the person in the picture standing on the surfboard or lying on the surfboard?",
+    "answer": "Standing on a surfboard",
+    "choices": [
+     "Lying on the surfboard",
+     "Kneeling on a surfboard",
+     "Sitting on a surfboard",
+     "Standing on a surfboard"
+    ],
+    "end_time": 58.35
+   }
+  ]
+ },
+ {
+  "video_id": 1240,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/171.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What action is being performed with this tool?",
+    "answer": "The tool is being displayed.",
+    "choices": [
+     "The tool is being purchased.",
+     "The tool is being examined.",
+     "The tool is being displayed.",
+     "The tool is being cleaned."
+    ],
+    "end_time": 30.06
+   }
+  ]
+ },
+ {
+  "video_id": 554,
+  "video_path": "/data/ovobench/videos/youcook2/so-RuJQY1d0.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before add paneer cashews walnuts tomatoes and little yogurt and mix it evenly",
+    "answer": "cover it with lid and let it cook until the veggies are the done",
+    "choices": [
+     "spray cooking oil on the bottom and side of the baking dish",
+     "cover the dish and put it into a 400deg preheated oven for 40 min",
+     "sprinkle saffron oil over it and finally top it with fried onions and cilantro",
+     "cover it with lid and let it cook until the veggies are the done"
+    ],
+    "end_time": 192
+   }
+  ]
+ },
+ {
+  "video_id": 1052,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/10.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the color of the character's outfit on the platform?",
+    "answer": "Brown.",
+    "choices": [
+     "Red.",
+     "Gray",
+     "Brown.",
+     "Green"
+    ],
+    "end_time": 144.34
+   }
+  ]
+ },
+ {
+  "video_id": 6,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/4ba774a8-cd2a-4889-9971-cc91f5c1afd4.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Where Was the plate before I picked it?",
+    "answer": "on the cupboard",
+    "choices": [
+     "on the counter",
+     "on the cupboard",
+     "on the table",
+     "in the dish washer"
+    ],
+    "end_time": 193
+   }
+  ]
+ },
+ {
+  "video_id": 1152,
+  "video_path": "/data/ovobench/videos/Ego4D/video/045fcc4d-ad1b-441c-a28c-45bebb88f9bf.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do with the large item on the counter?",
+    "answer": "The person is going to lift the pot.",
+    "choices": [
+     "The person is going to lift the pot.",
+     "The person is going to serve the food.",
+     "The person is going to move the pot.",
+     "The person is going to stir the contents."
+    ],
+    "end_time": 305.6
+   }
+  ]
+ },
+ {
+  "video_id": 388,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/245f3b76-ef46-48d1-b37c-afe73efbf1cf.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where was the shelf ?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "on the left side",
+     "on the floor",
+     "on the cabinet"
+    ],
+    "end_time": 329
+   }
+  ]
+ },
+ {
+  "video_id": 1361,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/45.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is written below the logo on the building?",
+    "answer": "AEGIS",
+    "choices": [
+     "AEGIS",
+     "HORIZON",
+     "SUMMIT",
+     "BEACON"
+    ],
+    "end_time": 115.46
+   }
+  ]
+ },
+ {
+  "video_id": 901,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/249.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "How many different types of food items are packed in the lunchbox?",
+    "answer": "There are four different types of food items in the lunchbox.",
+    "choices": [
+     "The lunchbox contains five distinct types of food items.",
+     "There are four different types of food items in the lunchbox.",
+     "Inside the lunchbox, you will find three various kinds of food items.",
+     "The lunchbox is packed with a total of six different food items."
+    ],
+    "end_time": 280.27
+   }
+  ]
+ },
+ {
+  "video_id": 728,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/34.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "From which direction is the ball approaching the goal area?",
+    "answer": "The ball is coming from the right side.",
+    "choices": [
+     "The ball is coming from the left side.",
+     "The ball is coming from the top.",
+     "The ball is coming from the center.",
+     "The ball is coming from the right side."
+    ],
+    "end_time": 215.42000000000002
+   }
+  ]
+ },
+ {
+  "video_id": 1230,
+  "video_path": "/data/ovobench/videos/Ego4D/video/6a7972a1-4984-4680-b91c-3326dbbe97aa.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What action takes place with the pan on the stove?",
+    "answer": "Oil is poured into the pan.",
+    "choices": [
+     "Pasta is boiled in the pan.",
+     "Oil is poured into the pan.",
+     "Water is heated in the pan.",
+     "Vegetables are sautéd in the pan."
+    ],
+    "end_time": 153.3
+   }
+  ]
+ },
+ {
+  "video_id": 525,
+  "video_path": "/data/ovobench/videos/hirest/oDRoXgINJAU_108_288.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before add carrot on pan",
+    "answer": "fry vegetables using pan",
+    "choices": [
+     "add sous on it",
+     "add tomato and needed herbs",
+     "fry vegetables using pan",
+     "take out meat"
+    ],
+    "end_time": 25
+   }
+  ]
+ },
+ {
+  "video_id": 1080,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/72.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What pattern is on the black and red uniform?",
+    "answer": "Striped.",
+    "choices": [
+     "Plaid.",
+     "Dotted.",
+     "Striped.",
+     "Checkered."
+    ],
+    "end_time": 41.6
+   }
+  ]
+ },
+ {
+  "video_id": 47,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/cc2a687e-e871-4319-85c9-c0161678903d.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Who did I talk to in the living room?",
+    "answer": "a man with sunglasses",
+    "choices": [
+     "a woman with blonde hair",
+     "a man with sunglasses",
+     "a dog",
+     "a man with a white shirt"
+    ],
+    "end_time": 81
+   }
+  ]
+ },
+ {
+  "video_id": 1109,
+  "video_path": "/data/ovobench/videos/Ego4D/video/005efbab-c314-48d8-8dd9-bfc1263ec5df.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person going to do?",
+    "answer": "The person is going to drill a hole.",
+    "choices": [
+     "The individual intends to plant a tree.",
+     "The person is going to drill a hole.",
+     "The person is planning to paint a mural.",
+     "The person is preparing to change a tire."
+    ],
+    "end_time": 88.43
+   }
+  ]
+ },
+ {
+  "video_id": 395,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/da074982-6ab1-4d82-a35b-20d08e9bbe0b.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where was the tray before I removed it from the oven?",
+    "answer": "Unable to answer",
+    "choices": [
+     "table",
+     "shelve",
+     "Unable to answer",
+     "rack"
+    ],
+    "end_time": 297
+   }
+  ]
+ },
+ {
+  "video_id": 1378,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/231.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the text on the screen now?",
+    "answer": "WHAT DID I JUST HEAR",
+    "choices": [
+     "PREPARING THE VEGAN EGG MIXTURE",
+     "Vegan Eggless Eggs",
+     "WHAT DID I JUST HEAR",
+     "IS THIS EVEN REAL"
+    ],
+    "end_time": 358.92
+   }
+  ]
+ },
+ {
+  "video_id": 888,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/176.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is the person holding in their hands while wearing orange gloves?",
+    "answer": "Dry ice block.",
+    "choices": [
+     "A frozen fish wrapped in plastic.",
+     "Dry ice block.",
+     "An ice cream cone with vanilla flavor.",
+     "A bright orange tangerine."
+    ],
+    "end_time": 167.73
+   }
+  ]
+ },
+ {
+  "video_id": 803,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/171.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is the orientation of the screwdriver?",
+    "answer": "The angle of the screwdriver relative to the wall socket is 90 degrees.",
+    "choices": [
+     "The screwdriver forms a 45-degree angle with the wall.",
+     "The screwdriver is aligned at a 15-degree angle with the horizontal.",
+     "The angle of the screwdriver relative to the wall socket is 90 degrees.",
+     "The screwdriver is oriented at a 110-degree angle towards the surface."
+    ],
+    "end_time": 65.08
+   }
+  ]
+ },
+ {
+  "video_id": 1238,
+  "video_path": "/data/ovobench/videos/Ego4D/video/80c835c8-d7ec-4c6d-b1af-58315c333cbf.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is the man doing with the motorcycle?",
+    "answer": "He is fastening a bolt on the motorcycle.",
+    "choices": [
+     "He is fastening a bolt on the motorcycle.",
+     "He is adjusting the handlebars of the motorcycle.",
+     "He is inspecting the brakes on the motorcycle.",
+     "He is checking the tire pressure on the motorcycle."
+    ],
+    "end_time": 61.43
+   }
+  ]
+ },
+ {
+  "video_id": 564,
+  "video_path": "/data/ovobench/videos/youcook2/-dh_uGahzYo.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before heat some ghee in a pan",
+    "answer": "add cumin seeds green cardamom cinnamon sticks to a blender",
+    "choices": [
+     "add cumin seeds green cardamom cinnamon sticks to a blender",
+     "add the blended spice to the pot",
+     "add the mixture",
+     "add the black cardamom to the pan"
+    ],
+    "end_time": 138
+   }
+  ]
+ },
+ {
+  "video_id": 1038,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/192.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What color is the horse in the front that has a rider wearing an orange cap?",
+    "answer": "The horse is dark brown.",
+    "choices": [
+     "The horse is gray.",
+     "The horse is white.",
+     "The horse is black.",
+     "The horse is dark brown."
+    ],
+    "end_time": 49.47
+   }
+  ]
+ },
+ {
+  "video_id": 77,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/ab094ea2-9251-4f10-945b-c2ab00c5282e.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "what did i put in the cooking pot?",
+    "answer": "pot",
+    "choices": [
+     "carrot",
+     "pot",
+     "ginger",
+     "water"
+    ],
+    "end_time": 247
+   }
+  ]
+ },
+ {
+  "video_id": 1176,
+  "video_path": "/data/ovobench/videos/Ego4D/video/8989a6e3-bb75-420e-ac76-cb444b08bdd1.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do?",
+    "answer": "The person is about to cut a piece of wood.",
+    "choices": [
+     "The person is about to cut a piece of wood.",
+     "The person is about to climb a ladder.",
+     "The person is about to bake a loaf of bread.",
+     "The person is about to ride a bicycle."
+    ],
+    "end_time": 282.87
+   }
+  ]
+ },
+ {
+  "video_id": 351,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/a538b7bc-5ec2-496a-8bbe-9d6d38381a39.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "In what location did I see the trash can?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "inside the van",
+     "at the corner",
+     "on the stairs"
+    ],
+    "end_time": 362
+   }
+  ]
+ },
+ {
+  "video_id": 1407,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/192.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "Which number of horses is slightly behind now?",
+    "answer": "4",
+    "choices": [
+     "6",
+     "22",
+     "333",
+     "4"
+    ],
+    "end_time": 136.33
+   }
+  ]
+ },
+ {
+  "video_id": 865,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/34.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What object is being played by the player in blue?",
+    "answer": "Soccer ball.",
+    "choices": [
+     "Soccer ball.",
+     "Tennis ball",
+     "Handball",
+     "Rugby ball"
+    ],
+    "end_time": 139.51
+   }
+  ]
+ },
+ {
+  "video_id": 764,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/1.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is the position of the wooden spoon in the sauce?",
+    "answer": "The wooden spoon is partially submerged in the sauce.",
+    "choices": [
+     "The wooden spoon is partially submerged in the sauce.",
+     "The wooden spoon is balanced on the pot's handle, not touching the sauce.",
+     "The wooden spoon is leaning against the side of the pot, submerged halfway into the sauce.",
+     "The wooden spoon is floating on the surface of the sauce."
+    ],
+    "end_time": 736.72
+   }
+  ]
+ },
+ {
+  "video_id": 1273,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/115.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is he doing with the jalapeños?",
+    "answer": "He is grilling them.",
+    "choices": [
+     "He is roasting them.",
+     "He is pickling them.",
+     "He is grilling them.",
+     "He is stuffing them."
+    ],
+    "end_time": 278.69
+   }
+  ]
+ },
+ {
+  "video_id": 608,
+  "video_path": "/data/ovobench/videos/star/H41MY.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "Which object did the person take before they drank from the cup/glass/bottle?",
+    "answer": "The sandwich.",
+    "choices": [
+     "The phone/camera.",
+     "The sandwich.",
+     "The book.",
+     "The blanket."
+    ],
+    "end_time": 10
+   }
+  ]
+ },
+ {
+  "video_id": 1020,
+  "video_path": "/data/ovobench/videos/Ego4D/video/c984e958-2f3a-4260-b155-d59a443350bf.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the texture of the floor in this area?",
+    "answer": "Terrazzo floor.",
+    "choices": [
+     "Tile floor",
+     "Terrazzo floor.",
+     "Hardwood floor",
+     "Polished concrete floor"
+    ],
+    "end_time": 104.5
+   }
+  ]
+ },
+ {
+  "video_id": 22,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/38a0d090-c67f-4197-b2a6-65cb56c356c5.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "what did I put in the plastic bag?",
+    "answer": "Plastic garbage",
+    "choices": [
+     "Garbage",
+     "Plastic garbage",
+     "Potato",
+     "Vegetables"
+    ],
+    "end_time": 377
+   }
+  ]
+ },
+ {
+  "video_id": 1145,
+  "video_path": "/data/ovobench/videos/Ego4D/video/d62f9c1c-7d01-4350-a0fb-ec553dad8cf2.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What action is the person about to take?",
+    "answer": "The person is about to turn on the faucet.",
+    "choices": [
+     "The person is about to open a window.",
+     "The person is about to adjust the mirror.",
+     "The person is about to turn on the faucet.",
+     "The person is about to switch on the kitchen light."
+    ],
+    "end_time": 37.37
+   }
+  ]
+ },
+ {
+  "video_id": 357,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/4a9a6049-61cf-47b1-b384-0a22556e88e0.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "How many path way did I saw",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "one",
+     "three"
+    ],
+    "end_time": 400
+   }
+  ]
+ },
+ {
+  "video_id": 1454,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/195.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "How many entries in column C are numeric?",
+    "answer": "5",
+    "choices": [
+     "5",
+     "7",
+     "9",
+     "3"
+    ],
+    "end_time": 11.05
+   }
+  ]
+ },
+ {
+  "video_id": 931,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/124.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What color is his tie?",
+    "answer": "purple",
+    "choices": [
+     "Rainbow Colors",
+     "Black",
+     "purple",
+     "Blue"
+    ],
+    "end_time": 97.39
+   }
+  ]
+ },
+ {
+  "video_id": 690,
+  "video_path": "/data/ovobench/videos/Ego4D/video/8989a6e3-bb75-420e-ac76-cb444b08bdd1.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is the man doing?",
+    "answer": "The man is descending the stairs.",
+    "choices": [
+     "The man is touching the plank.",
+     "The man is climbing the stairs.",
+     "The man is descending the stairs.",
+     "The man is squatting on the stairs."
+    ],
+    "end_time": 93.7
+   }
+  ]
+ },
+ {
+  "video_id": 1311,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/250.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is she doing with the chicken in her hands?",
+    "answer": "She is putting the chicken down.",
+    "choices": [
+     "She is placing the chicken into a pot of water.",
+     "She is putting the chicken down.",
+     "She is holding the chicken while preparing to cook it.",
+     "She is cutting the chicken into smaller pieces."
+    ],
+    "end_time": 157.89
+   }
+  ]
+ },
+ {
+  "video_id": 521,
+  "video_path": "/data/ovobench/videos/hirest/8KWG-HxHcbE_126_412.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before add chopped cease",
+    "answer": "add chicken drop and banana pieces",
+    "choices": [
+     "mix all well",
+     "add herbs on pot",
+     "add doll and mix well",
+     "add chicken drop and banana pieces"
+    ],
+    "end_time": 208
+   }
+  ]
+ },
+ {
+  "video_id": 1059,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/66.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the expression of the crowd in the background as the ball heads towards the goal?",
+    "answer": "The crowd appears excited and is cheering.",
+    "choices": [
+     "The crowd appears restless and murmuring with anticipation.",
+     "The crowd looks anxious and hopeful, holding their breath.",
+     "The crowd seems tense and focused on the ball's trajectory.",
+     "The crowd appears excited and is cheering."
+    ],
+    "end_time": 4.04
+   }
+  ]
+ },
+ {
+  "video_id": 30,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/7bf24899-4a05-46d4-b47d-36ce045643d8.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "How many cards did I place on the table?",
+    "answer": "one",
+    "choices": [
+     "one",
+     "two",
+     "four",
+     "seven"
+    ],
+    "end_time": 293
+   }
+  ]
+ },
+ {
+  "video_id": 1192,
+  "video_path": "/data/ovobench/videos/Ego4D/video/ccf8a14a-e815-4a2d-8ddc-8863b4e158a6.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person preparing to do?",
+    "answer": "The person is preparing to perform or play music.",
+    "choices": [
+     "The person is preparing to exercise or work out.",
+     "The person is preparing to go on a trip or travel.",
+     "The person is preparing to perform or play music.",
+     "The person is preparing to give a speech or presentation."
+    ],
+    "end_time": 161.6
+   }
+  ]
+ },
+ {
+  "video_id": 475,
+  "video_path": "/data/ovobench/videos/OpenEQA/012-hm3d-XB4GS9ShBRE.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "How can I turn off the lamp in the bedroom?",
+    "answer": "Unable to answer",
+    "choices": [
+     "It cannot be turned off",
+     "Use the wall switch",
+     "Unable to answer"
+    ],
+    "end_time": 7
+   }
+  ]
+ },
+ {
+  "video_id": 1386,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/101.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What's on the billboard on the right?",
+    "answer": "NTB",
+    "choices": [
+     "NTC",
+     "NTD",
+     "NTE",
+     "NTB"
+    ],
+    "end_time": 56.64
+   }
+  ]
+ },
+ {
+  "video_id": 942,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/322.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What small animal appears next to them on the bridge?",
+    "answer": "A raccoon.",
+    "choices": [
+     "A squirrel.",
+     "A cat.",
+     "A dog.",
+     "A raccoon."
+    ],
+    "end_time": 47.84
+   }
+  ]
+ },
+ {
+  "video_id": 693,
+  "video_path": "/data/ovobench/videos/Ego4D/video/8918b804-75aa-4bc2-b35b-c22f7fd4a9cd.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is the arrangement of the cut wooden pieces on the floor?",
+    "answer": "The pieces are scattered, with some leaning and others laid flat.",
+    "choices": [
+     "The wooden pieces are placed in a circular pattern, with each piece touching the next.",
+     "The pieces are arranged in a spiral configuration, starting from the center.",
+     "The pieces are scattered, with some leaning and others laid flat.",
+     "The wooden pieces appear to be sorted by size, forming a gradient arrangement."
+    ],
+    "end_time": 288.73
+   }
+  ]
+ },
+ {
+  "video_id": 1302,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/240.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "How is she trying to evade the bull?",
+    "answer": "She is trying to jump over the barrier.",
+    "choices": [
+     "She is ducking into a narrow alleyway.",
+     "She is pointing to the crowd.",
+     "She is trying to jump over the barrier.",
+     "She is rolling underneath a fence."
+    ],
+    "end_time": 160.33
+   }
+  ]
+ },
+ {
+  "video_id": 548,
+  "video_path": "/data/ovobench/videos/youcook2/R-EnNr_oH8A.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before cut the beef into thin long slices",
+    "answer": "add grated fresh pear to the marinade mix well and keep aside",
+    "choices": [
+     "put some grape seed oil into a pan add chopped onions and fry till translucent",
+     "add pepper to the marinade mixture",
+     "add grape seed oil to a pan and spread it all around",
+     "add grated fresh pear to the marinade mix well and keep aside"
+    ],
+    "end_time": 186
+   }
+  ]
+ },
+ {
+  "video_id": 1103,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/49.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the pattern on the woman's clothing?",
+    "answer": "Floral.",
+    "choices": [
+     "Striped.",
+     "Polka dots.",
+     "Geometric shapes.",
+     "Floral."
+    ],
+    "end_time": 217.01
+   }
+  ]
+ },
+ {
+  "video_id": 184,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/aa2afb03-41d8-42fc-a111-982d9319f1c4.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "what gloves color was the dish washer wearing",
+    "answer": "orange",
+    "choices": [
+     "orange",
+     "green",
+     "yellow",
+     "blue"
+    ],
+    "end_time": 75
+   }
+  ]
+ },
+ {
+  "video_id": 1135,
+  "video_path": "/data/ovobench/videos/Ego4D/video/b5bd7bfa-271f-4237-ac6e-f42348adc2a4.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person going to do?",
+    "answer": "Move the bicycle to the table.",
+    "choices": [
+     "Give the bicycle to a friend.",
+     "Repair the bicycle at the workshop.",
+     "Sell the bicycle at a garage sale.",
+     "Move the bicycle to the table."
+    ],
+    "end_time": 73.93
+   }
+  ]
+ },
+ {
+  "video_id": 339,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/88dcb32f-a537-47de-b3bf-f9149352bbb9.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where is the screwdriver?",
+    "answer": "Unable to answer",
+    "choices": [
+     "on the motorcycle",
+     "in the toolbox",
+     "at the working table",
+     "Unable to answer"
+    ],
+    "end_time": 384
+   }
+  ]
+ },
+ {
+  "video_id": 1401,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/94.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the score displayed at the bottom of the scene?",
+    "answer": "Phillies 90, Raptors 90",
+    "choices": [
+     "Phillies 90, Raptors 90",
+     "Heat 102, Mavericks 102",
+     "Celtics 88, Spurs 88",
+     "Giants 85, Red Sox 85"
+    ],
+    "end_time": 25.24
+   }
+  ]
+ },
+ {
+  "video_id": 914,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/185.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "How many athletes are visible in the race scene?",
+    "answer": "There are seven athletes visible in the race scene.",
+    "choices": [
+     "There are four athletes visible in the race scene.",
+     "There are three athletes visible in the race scene.",
+     "There are five athletes visible in the race scene.",
+     "There are seven athletes visible in the race scene."
+    ],
+    "end_time": 268.59
+   }
+  ]
+ },
+ {
+  "video_id": 755,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/44.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is the position of the woman relative to the tree branches?",
+    "answer": "The person is standing on a branch and holding another branch for support.",
+    "choices": [
+     "The person is crouching on a branch with arms around it.",
+     "The person is lying down on a branch, looking up.",
+     "The person is standing on a branch and holding another branch for support.",
+     "This person is climbing up from under the tree."
+    ],
+    "end_time": 234.07999999999998
+   }
+  ]
+ },
+ {
+  "video_id": 1277,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/110.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "How does he hold the glass while drinking?",
+    "answer": "He holds the glass with one hand near his mouth, the other hand is on the phone.",
+    "choices": [
+     "He clasps the glass with a firm hold around the top, bringing it to his lips.",
+     "He holds the glass with one hand near his mouth, the other hand is on the phone.",
+     "He holds the glass at mid-height with a relaxed grip as he drinks.",
+     "He grips the glass with both hands at the base while sipping."
+    ],
+    "end_time": 55.8
+   }
+  ]
+ },
+ {
+  "video_id": 489,
+  "video_path": "/data/ovobench/videos/COIN/Wd3ihpZqOck.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do after ink the marked area",
+    "answer": "transfer print",
+    "choices": [
+     "scrape tarpaulin without ink",
+     "draw black patterns",
+     "transfer pattern to board or tarpaulin",
+     "transfer print"
+    ],
+    "end_time": 111
+   }
+  ]
+ },
+ {
+  "video_id": 1026,
+  "video_path": "/data/ovobench/videos/Ego4D/video/f801d038-60b9-4957-bd9d-87263202cbb7.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What art supplies are being used for painting?",
+    "answer": "Watercolors, brushes.",
+    "choices": [
+     "Watercolors, brushes.",
+     "Oil paints, canvas.",
+     "Pastels, paper.",
+     "Gouache, sponges."
+    ],
+    "end_time": 217.9
+   }
+  ]
+ },
+ {
+  "video_id": 92,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/43db99a3-61ce-4548-ba5a-faf4c91c72f1.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Where did i put the soy sauce?",
+    "answer": "in the box",
+    "choices": [
+     "in the fridge",
+     "on the table",
+     "in the box",
+     "on the sink"
+    ],
+    "end_time": 271
+   }
+  ]
+ },
+ {
+  "video_id": 1110,
+  "video_path": "/data/ovobench/videos/Ego4D/video/005efbab-c314-48d8-8dd9-bfc1263ec5df.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is the person preparing to manipulate?",
+    "answer": "The person is about to handle or manipulate the wire.",
+    "choices": [
+     "The person is about to handle or manipulate the wire.",
+     "The person is about to handle or manipulate the plastic tubing.",
+     "The person is about to handle or manipulate the circuit board.",
+     "The person is about to handle or manipulate the metal sheet."
+    ],
+    "end_time": 107.03
+   }
+  ]
+ },
+ {
+  "video_id": 473,
+  "video_path": "/data/ovobench/videos/OpenEQA/001-hm3d-TPhiubUHKcP.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "What is the large, round, and black object on the wall?",
+    "answer": "Unable to answer",
+    "choices": [
+     "A picture frame",
+     "A painting",
+     "Unable to answer",
+     "A mirror"
+    ],
+    "end_time": 25
+   }
+  ]
+ },
+ {
+  "video_id": 1353,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/282.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What text is displayed now?",
+    "answer": "Peanut Butter Cup",
+    "choices": [
+     "Milk Bucket",
+     "Butter",
+     "Peanut Butter Cup",
+     "Peppermint Swirl"
+    ],
+    "end_time": 612.38
+   }
+  ]
+ },
+ {
+  "video_id": 982,
+  "video_path": "/data/ovobench/videos/Ego4D/video/15929976-8630-46c5-ae6b-84a4dacd2634.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What tool is being used?",
+    "answer": "Cordless drill.",
+    "choices": [
+     "Black plastic shell",
+     "Cordless drill.",
+     "Impact wrench",
+     "Hammer"
+    ],
+    "end_time": 37.97
+   }
+  ]
+ },
+ {
+  "video_id": 804,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/23.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Which player stands closer to the audience behind them?",
+    "answer": "The players in white shirts stand closer to the audience behind them.",
+    "choices": [
+     "The players in red shirts stand closer to the audience behind them.",
+     "The players in black shirts stand closer to the audience behind them.",
+     "The players in white shirts stand closer to the audience behind them.",
+     "The players in blue shirts stand closer to the audience behind them."
+    ],
+    "end_time": 8.04
+   }
+  ]
+ },
+ {
+  "video_id": 1306,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/187.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is he doing?",
+    "answer": "He is working on a computer.",
+    "choices": [
+     "He is working on a computer.",
+     "He is kneeling to tie the shoelace of the child next to the girl.",
+     "He is reading a book.",
+     "He is playing football."
+    ],
+    "end_time": 34.0
+   }
+  ]
+ },
+ {
+  "video_id": 575,
+  "video_path": "/data/ovobench/videos/youcook2/DBgap0YANhs.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do after mix fried onions with the rice",
+    "answer": "layer rice on top of the vegetables",
+    "choices": [
+     "mix the potatoes and onions in",
+     "add mint coriander tumeric chili powder masala salt and tomatos to the bowl",
+     "layer rice on top of the vegetables",
+     "add oil ginger and garlic to a pot"
+    ],
+    "end_time": 362
+   }
+  ]
+ },
+ {
+  "video_id": 1056,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/84.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the color of the clothing of the individual on the digital display?",
+    "answer": "Red and black.",
+    "choices": [
+     "Blue and white.",
+     "Green and yellow.",
+     "Grey and pink.",
+     "Red and black."
+    ],
+    "end_time": 289.37
+   }
+  ]
+ },
+ {
+  "video_id": 285,
+  "video_path": "/data/ovobench/videos/OpenEQA/013-hm3d-svBbv1Pavdk.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Is this home on the first floor?",
+    "answer": "No, it's on the second floor.",
+    "choices": [
+     "Yes, it's on the first floor.",
+     "No, it's on the second floor."
+    ],
+    "end_time": 95
+   }
+  ]
+ },
+ {
+  "video_id": 1121,
+  "video_path": "/data/ovobench/videos/Ego4D/video/4921fa23-9b0a-4bed-b6d0-2255e9615132.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do?",
+    "answer": "The person is about to shape the dough into balls.",
+    "choices": [
+     "The person is about to flatten the dough with a rolling pin.",
+     "The person is about to shape the dough into balls.",
+     "The person is about to cover the dough and let it rest.",
+     "The person is about to add ingredients to the dough."
+    ],
+    "end_time": 229.7
+   }
+  ]
+ },
+ {
+  "video_id": 474,
+  "video_path": "/data/ovobench/videos/OpenEQA/002-hm3d-wcojb4TFT35.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Is the house doorway open or closed?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "The house doorway is closed."
+    ],
+    "end_time": 8
+   }
+  ]
+ },
+ {
+  "video_id": 1440,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/254.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What name is on the cardboard house?",
+    "answer": "BiBi",
+    "choices": [
+     "Ziggy",
+     "Coco",
+     "BiBi",
+     "Maxi"
+    ],
+    "end_time": 21.27
+   }
+  ]
+ },
+ {
+  "video_id": 814,
+  "video_path": "/data/ovobench/videos/YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=3.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is on the back of the old man?",
+    "answer": "Gourd.",
+    "choices": [
+     "Gourd.",
+     "Bamboo.",
+     "Rock.",
+     "Monkey."
+    ],
+    "end_time": 393
+   }
+  ]
+ },
+ {
+  "video_id": 771,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/270.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Which spoon is he touching with the test strip?",
+    "answer": "He is touching the second spoon from the left with the test strip.",
+    "choices": [
+     "He is touching the second spoon from the left with the test strip.",
+     "He is touching the first spoon from the right with the test strip.",
+     "He is touching the third spoon from the left with the test strip.",
+     "He is touching the last spoon on the right with the test strip."
+    ],
+    "end_time": 102.77000000000001
+   }
+  ]
+ },
+ {
+  "video_id": 1296,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/254.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "How is the monkey in the orange shirt eating?",
+    "answer": "The monkey is eating with a fork.",
+    "choices": [
+     "The monkey is eating while sitting down.",
+     "The monkey is eating using a spoon.",
+     "The monkey is eating with its hands.",
+     "The monkey is eating with a fork."
+    ],
+    "end_time": 293.13
+   }
+  ]
+ },
+ {
+  "video_id": 589,
+  "video_path": "/data/ovobench/videos/star/43FG9.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "Which object did the person close before they put down the clothes?",
+    "answer": "The closet/cabinet.",
+    "choices": [
+     "The book.",
+     "The closet/cabinet.",
+     "The pillow.",
+     "The box."
+    ],
+    "end_time": 8
+   }
+  ]
+ },
+ {
+  "video_id": 1042,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/67.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What shape are the pieces of potato in the pan?",
+    "answer": "The pieces of potato in the pan are diced cubes.",
+    "choices": [
+     "The pieces of potato in the pan are thin slices.",
+     "The pieces of potato in the pan are wedges.",
+     "The pieces of potato in the pan are in large chunks.",
+     "The pieces of potato in the pan are diced cubes."
+    ],
+    "end_time": 25.25
+   }
+  ]
+ },
+ {
+  "video_id": 189,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/60e7e14d-cbed-46d1-924d-6ce451ea7d7c.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "where is the blue bucket",
+    "answer": "on the floor",
+    "choices": [
+     "on the floor",
+     "on the table",
+     "on the shelf",
+     "on the bed"
+    ],
+    "end_time": 116
+   }
+  ]
+ },
+ {
+  "video_id": 1153,
+  "video_path": "/data/ovobench/videos/Ego4D/video/0b0f7069-ef6b-4d6e-bb84-6eaa151e739e.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person going to do?",
+    "answer": "The person is going to pour some water.",
+    "choices": [
+     "The person is going to start cooking.",
+     "The person is going to read a book.",
+     "The person is going to make a phone call.",
+     "The person is going to pour some water."
+    ],
+    "end_time": 187.0
+   }
+  ]
+ },
+ {
+  "video_id": 331,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/75958c37-1002-4b2d-a455-168b0ebcaf8a.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "How many trays did i take out of the oven?",
+    "answer": "Unable to answer",
+    "choices": [
+     "one tray",
+     "Unable to answer",
+     "three trays",
+     "four trays"
+    ],
+    "end_time": 182
+   }
+  ]
+ },
+ {
+  "video_id": 1431,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/286.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the license plate number of this car?",
+    "answer": "3461EK-7",
+    "choices": [
+     "K243BM66",
+     "MA075H50",
+     "C451MHZZ",
+     "3461EK-7"
+    ],
+    "end_time": 503.0
+   }
+  ]
+ },
+ {
+  "video_id": 885,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/105.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What object is the person approaching?",
+    "answer": "A wooden pathway leading up the hill.",
+    "choices": [
+     "A stone staircase leading up the hill.",
+     "A metal bridge leading up the hill.",
+     "A wooden pathway leading up the hill.",
+     "A dirt path leading up the hill."
+    ],
+    "end_time": 21.79
+   }
+  ]
+ },
+ {
+  "video_id": 662,
+  "video_path": "/data/ovobench/videos/YouTube_Games/QRJDDR_z3Lk&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=5.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Which direction am I moving?",
+    "answer": "Upstairs.",
+    "choices": [
+     "Upstairs.",
+     "Right.",
+     "Left.",
+     "Downstairs."
+    ],
+    "end_time": 258
+   }
+  ]
+ },
+ {
+  "video_id": 1297,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/158.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What just happened to the car in front?",
+    "answer": "The car flipped over and crashed.",
+    "choices": [
+     "The car flipped over and crashed.",
+     "The car is stopping.",
+     "The car swerved off the road.",
+     "The car was driftting."
+    ],
+    "end_time": 102.0
+   }
+  ]
+ },
+ {
+  "video_id": 488,
+  "video_path": "/data/ovobench/videos/COIN/C4P8VCekA3Y.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before use sandpaper/metal to polish rubber near leak",
+    "answer": "look for leaks",
+    "choices": [
+     "look for leaks",
+     "put inner tube back",
+     "apply glue",
+     "paste patch"
+    ],
+    "end_time": 31
+   }
+  ]
+ },
+ {
+  "video_id": 1061,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/31.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the color pattern of the creature on the left?",
+    "answer": "Grey color",
+    "choices": [
+     "Green color",
+     "Blue color",
+     "Grey color",
+     "Black color"
+    ],
+    "end_time": 812.12
+   }
+  ]
+ },
+ {
+  "video_id": 230,
+  "video_path": "/data/ovobench/videos/OpenEQA/013-hm3d-svBbv1Pavdk.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Where can I sit and eat if I don't want to use the dining table?",
+    "answer": "Use the kitchen bar counter",
+    "choices": [
+     "Use the kitchen bar counter",
+     "Use the floor in the hallway",
+     "Use the bed in the bedroom",
+     "Use the couch in the living room"
+    ],
+    "end_time": 105
+   }
+  ]
+ },
+ {
+  "video_id": 1194,
+  "video_path": "/data/ovobench/videos/Ego4D/video/ebc98edd-f56e-431a-acb5-9d40fea9d4c6.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do with the objects around them?",
+    "answer": "The person is going to clean the cooker.",
+    "choices": [
+     "The person is about to start a cooking lesson.",
+     "The person is going to clean the cooker.",
+     "The person is arranging the utensils.",
+     "The person is about to prepare a meal."
+    ],
+    "end_time": 69.03
+   }
+  ]
+ },
+ {
+  "video_id": 316,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/2c1724ce-f438-4d63-a699-8a7f65e3cbd9.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "What colour is the paper I put on the table",
+    "answer": "Unable to answer",
+    "choices": [
+     "blue",
+     "black",
+     "Unable to answer",
+     "yellow"
+    ],
+    "end_time": 380
+   }
+  ]
+ },
+ {
+  "video_id": 1389,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/65.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the current score displayed on the scoreboard?",
+    "answer": "Patriots BC 8, Rivers Hoopers 13",
+    "choices": [
+     "Patriots BC 5, Rivers Hoopers 13",
+     "Patriots BC 8, Rivers Hoopers 13",
+     "Patriots BC 35, Rivers Hoopers 20",
+     "Patriots BC 15, Rivers Hoopers 18"
+    ],
+    "end_time": 45.67
+   }
+  ]
+ },
+ {
+  "video_id": 809,
+  "video_path": "/data/ovobench/videos/YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=1.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is under the monkey?",
+    "answer": "A piece of cloud.",
+    "choices": [
+     "The trees",
+     "A piece of rock.",
+     "A piece of cloud.",
+     "The ground."
+    ],
+    "end_time": 172
+   }
+  ]
+ },
+ {
+  "video_id": 664,
+  "video_path": "/data/ovobench/videos/YouTube_Games/RiIYSrrwjuU&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=6.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is the relative position of the sword and me?",
+    "answer": "On top of my head.",
+    "choices": [
+     "On my right.",
+     "On my back.",
+     "On top of my head.",
+     "On my left."
+    ],
+    "end_time": 269
+   }
+  ]
+ },
+ {
+  "video_id": 1262,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/64.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What gesture is he making to the goalkeeper?",
+    "answer": "He is sidestepping.",
+    "choices": [
+     "He is extending his arms for balance.",
+     "He is leaning forward in an aggressive stance.",
+     "He is raising his foot for a kick.",
+     "He is sidestepping."
+    ],
+    "end_time": 65.12
+   }
+  ]
+ },
+ {
+  "video_id": 562,
+  "video_path": "/data/ovobench/videos/youcook2/E9O9-6TQUw0.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before cover the pork in plastic wrap and pound",
+    "answer": "cut the pork into slices",
+    "choices": [
+     "cut the pork into slices",
+     "mix eggs milk salt and pepper together",
+     "melt butter in the pan",
+     "sprinkle salt and pepper on top of the meat"
+    ],
+    "end_time": 120
+   }
+  ]
+ },
+ {
+  "video_id": 1096,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/13.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What type of clothing is he wearing?",
+    "answer": "light-colored shirt",
+    "choices": [
+     "dark-colored pants",
+     "light-colored shirt",
+     "denim jeans",
+     "woolen jacket"
+    ],
+    "end_time": 227.32
+   }
+  ]
+ },
+ {
+  "video_id": 121,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/c6470548-81a3-4d9c-8bee-87a955948d5c.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "where is the stove?",
+    "answer": "on the walks around",
+    "choices": [
+     "on the truck",
+     "on the walks around",
+     "on the table",
+     "in the tent"
+    ],
+    "end_time": 245
+   }
+  ]
+ },
+ {
+  "video_id": 1182,
+  "video_path": "/data/ovobench/videos/Ego4D/video/a4385c9b-84f0-4d8f-9227-1efe9f264d50.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do?",
+    "answer": "The person is about to knead the dough.",
+    "choices": [
+     "The person is setting up to play the drums.",
+     "The individual is about to start a barbecue.",
+     "The person is about to knead the dough.",
+     "The individual is preparing to paint a canvas."
+    ],
+    "end_time": 194.1
+   }
+  ]
+ },
+ {
+  "video_id": 369,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/17bb68e6-328e-428d-8f1c-9fbf8b2471f2.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where did I put the door mat?",
+    "answer": "Unable to answer",
+    "choices": [
+     "on the wall",
+     "Unable to answer",
+     "on the table",
+     "on the chair"
+    ],
+    "end_time": 177
+   }
+  ]
+ },
+ {
+  "video_id": 1331,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/263.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What brand name is on the toothpaste?",
+    "answer": "Colgate",
+    "choices": [
+     "Aquafresh",
+     "Sensodyne",
+     "Crest",
+     "Colgate"
+    ],
+    "end_time": 80.88
+   }
+  ]
+ },
+ {
+  "video_id": 880,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/68.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What type of vehicle is being observed?",
+    "answer": "Motorcycle.",
+    "choices": [
+     "Sedan",
+     "Motorcycle.",
+     "Bicycle",
+     "SUV"
+    ],
+    "end_time": 287.47
+   }
+  ]
+ },
+ {
+  "video_id": 762,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/1.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is she putting the seasoning into?",
+    "answer": "She is putting the seasoning into a glass container.",
+    "choices": [
+     "She is putting the seasoning into a small bowl.",
+     "She is putting the seasoning into a White bottle.",
+     "She is putting the seasoning into a glass container.",
+     "She is putting the seasoning into a the pot."
+    ],
+    "end_time": 159.84
+   }
+  ]
+ },
+ {
+  "video_id": 1244,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/274.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "How is the water flowing?",
+    "answer": "The water is flowing turbulently.",
+    "choices": [
+     "The water is flowing smoothly downstream.",
+     "The water is flowing turbulently.",
+     "The water is trickling gently over the rocks.",
+     "The water is cascading forcefully over the falls."
+    ],
+    "end_time": 188.47
+   }
+  ]
+ },
+ {
+  "video_id": 518,
+  "video_path": "/data/ovobench/videos/hirest/2nkCdciXDa8_55_423.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do after attach pebble piece",
+    "answer": "sew the edges",
+    "choices": [
+     "attach background piece",
+     "merge them",
+     "sew the edges",
+     "cut the fabric"
+    ],
+    "end_time": 255
+   }
+  ]
+ },
+ {
+  "video_id": 1049,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/198.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "How would you describe the hairstyle of the person completing the obstacle course?",
+    "answer": "The person's hairstyle features curly hair.",
+    "choices": [
+     "The individual completing the course sports a buzz cut.",
+     "The person's hairstyle features curly hair.",
+     "The person has straight hair tied back in a ponytail.",
+     "The participant completing the obstacle course has shoulder-length wavy hair."
+    ],
+    "end_time": 227.2
+   }
+  ]
+ },
+ {
+  "video_id": 196,
+  "video_path": "/data/ovobench/videos/OpenEQA/016-hm3d-nrA1tAA17Yp.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Is the piano keyboard cover open or closed?",
+    "answer": "The piano keyboard cover is open.",
+    "choices": [
+     "The piano keyboard cover is open.",
+     "The piano keyboard cover is closed."
+    ],
+    "end_time": 119
+   }
+  ]
+ },
+ {
+  "video_id": 1155,
+  "video_path": "/data/ovobench/videos/Ego4D/video/0b0f7069-ef6b-4d6e-bb84-6eaa151e739e.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do?",
+    "answer": "The person is about to paint.",
+    "choices": [
+     "The person is about to write.",
+     "The person is about to cook.",
+     "The person is about to draw.",
+     "The person is about to paint."
+    ],
+    "end_time": 258.57
+   }
+  ]
+ },
+ {
+  "video_id": 317,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/2c1724ce-f438-4d63-a699-8a7f65e3cbd9.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "What stick did I pick from the container?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "screw driver",
+     "wrench",
+     "T spanner"
+    ],
+    "end_time": 336
+   }
+  ]
+ },
+ {
+  "video_id": 1390,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/65.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the current score displayed on the scoreboard?",
+    "answer": "Patriots BC 55, Rivers Hoopers 40",
+    "choices": [
+     "Patriots BC 8, Rivers Hoopers 13",
+     "Patriots BC 35, Rivers Hoopers 20",
+     "Patriots BC 5, Rivers Hoopers 13",
+     "Patriots BC 55, Rivers Hoopers 40"
+    ],
+    "end_time": 150.67
+   }
+  ]
+ },
+ {
+  "video_id": 858,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/242.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is this person holding in his hands?",
+    "answer": "Bucket lid",
+    "choices": [
+     "Bucket lid",
+     "Bucket",
+     "mobile phone",
+     "bag"
+    ],
+    "end_time": 62.47999999999999
+   }
+  ]
+ },
+ {
+  "video_id": 786,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/180.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Where is the wire located in relation to the hole in the wall?",
+    "answer": "The wire is protruding from the center of the hole.",
+    "choices": [
+     "The wire descends from above the hole.",
+     "The wire is protruding from the center of the hole.",
+     "The wire extends from the far-right side of the hole.",
+     "The wire is poking through the upper-right side of the hole."
+    ],
+    "end_time": 128.34
+   }
+  ]
+ },
+ {
+  "video_id": 1232,
+  "video_path": "/data/ovobench/videos/Ego4D/video/151dbdab-9705-4641-a8f7-9f432cec8c2e.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is this person doing?",
+    "answer": "Walking towards the bike.",
+    "choices": [
+     "Stepping outside the room.",
+     "Walking towards the bike.",
+     "Checking the tire pressure.",
+     "Organizing electrical wires."
+    ],
+    "end_time": 107.37
+   }
+  ]
+ },
+ {
+  "video_id": 565,
+  "video_path": "/data/ovobench/videos/youcook2/NXnQys_ejeg.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before place the strained rice on a plate",
+    "answer": "add vegetables and salt to the onions and stir",
+    "choices": [
+     "serve in a bowl with sauce on the side",
+     "cover the pot with a lid",
+     "add paneer chilis mint and seasoning to the vegetables and stir",
+     "add vegetables and salt to the onions and stir"
+    ],
+    "end_time": 350
+   }
+  ]
+ },
+ {
+  "video_id": 1057,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/65.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the color of the jersey worn by the person sitting on the bench?",
+    "answer": "The person on the bench is wearing a black jersey.",
+    "choices": [
+     "The person on the bench is wearing a blue jersey.",
+     "The person on the bench is wearing a red jersey.",
+     "The person on the bench is wearing a black jersey.",
+     "The person on the bench is wearing a green jersey."
+    ],
+    "end_time": 143.67
+   }
+  ]
+ },
+ {
+  "video_id": 160,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/20d3b630-8bbe-4ea4-9e42-c8fba057b72d.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Where was the hammer before I picked it?",
+    "answer": "on the left hand",
+    "choices": [
+     "on the left hand",
+     "on the right hand",
+     "on the wood",
+     "on the floor"
+    ],
+    "end_time": 127
+   }
+  ]
+ },
+ {
+  "video_id": 1206,
+  "video_path": "/data/ovobench/videos/Ego4D/video/16ba692f-cb3a-4998-be66-f7e5e74b49f2.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do?",
+    "answer": "The person is reaching for a napkin on the table.",
+    "choices": [
+     "The person is reaching for a napkin on the table.",
+     "The person is preparing to stand up from their chair.",
+     "The person is reaching to adjust their glasses.",
+     "The person is about to take a sip of their drink."
+    ],
+    "end_time": 27.13
+   }
+  ]
+ },
+ {
+  "video_id": 403,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/780f7a41-3573-4dd6-8658-d1c8c02ef0ba.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Who did I interacted with while shopping?",
+    "answer": "Unable to answer",
+    "choices": [
+     "the woman with glasses",
+     "Unable to answer",
+     "the cashier",
+     "the man with a cap"
+    ],
+    "end_time": 420
+   }
+  ]
+ },
+ {
+  "video_id": 1340,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/234.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What name and number are visible on the back of this person's jacket?",
+    "answer": "LAFFONT, 00",
+    "choices": [
+     "LAFFONT, 00",
+     "TOM, 21",
+     "MOTEEA, 18",
+     "GUS, 83"
+    ],
+    "end_time": 465.91
+   }
+  ]
+ },
+ {
+  "video_id": 971,
+  "video_path": "/data/ovobench/videos/Ego4D/video/8693853d-e39d-4af7-a702-11ba9129db50.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is the person holding in their right hand?",
+    "answer": "A hammer.",
+    "choices": [
+     "A red pen.",
+     "A welding tool.",
+     "A hammer.",
+     "A measuring tape."
+    ],
+    "end_time": 156.3
+   }
+  ]
+ },
+ {
+  "video_id": 700,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/42.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is the position of the blue bird relative to the human?",
+    "answer": "The blue bird is on top of the human's head.",
+    "choices": [
+     "The blue bird is on top of the human's head.",
+     "The blue bird is hovering a few feet away in front of the human.",
+     "The blue bird is sitting on a branch directly above the human.",
+     "The blue bird is on the left shoulder of the human."
+    ],
+    "end_time": 318.42
+   }
+  ]
+ },
+ {
+  "video_id": 1214,
+  "video_path": "/data/ovobench/videos/Ego4D/video/f43e2a97-b81b-4271-befd-569552d8129c.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is he doing?",
+    "answer": "He is wiping something with a rag.",
+    "choices": [
+     "He is wiping something with a rag.",
+     "He is hitting objects with a tool.",
+     "He is inspecting an object closely.",
+     "He is connecting the pipe to the interface."
+    ],
+    "end_time": 287.0
+   }
+  ]
+ },
+ {
+  "video_id": 520,
+  "video_path": "/data/ovobench/videos/hirest/yH3p_oMRyns_144_498.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do after put floral tape",
+    "answer": "wrap the bouquet",
+    "choices": [
+     "add greens",
+     "add another rose",
+     "wrap the bouquet",
+     "put another dahlia"
+    ],
+    "end_time": 228
+   }
+  ]
+ },
+ {
+  "video_id": 1073,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/141.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "How is his facial expression as he exercises?",
+    "answer": "His facial expression looks strained.",
+    "choices": [
+     "His facial expression is relaxed.",
+     "His facial expression looks strained.",
+     "His facial expression is focused.",
+     "His facial expression is calm."
+    ],
+    "end_time": 170.92
+   }
+  ]
+ },
+ {
+  "video_id": 130,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/b01fdd44-357c-4566-b487-d9ff21e56c2e.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "What did I put in the dust bin?",
+    "answer": "beef sauce",
+    "choices": [
+     "beef sauce",
+     "tomato",
+     "garlic"
+    ],
+    "end_time": 240
+   }
+  ]
+ },
+ {
+  "video_id": 1177,
+  "video_path": "/data/ovobench/videos/Ego4D/video/8989a6e3-bb75-420e-ac76-cb444b08bdd1.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do?",
+    "answer": "The person is about to saw a piece of wood.",
+    "choices": [
+     "The person is about to saw a piece of wood.",
+     "The person is about to climb a ladder.",
+     "The person is about to paint a wall.",
+     "The person is about to cut a piece of fabric."
+    ],
+    "end_time": 253.6
+   }
+  ]
+ },
+ {
+  "video_id": 367,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/33c3f556-cf99-45ae-9d01-9051b9b1f19e.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where did I put the video game box?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "on a table",
+     "in a cart",
+     "on the floor"
+    ],
+    "end_time": 290
+   }
+  ]
+ },
+ {
+  "video_id": 1382,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/231.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the text on this packaging bag?",
+    "answer": "EGGLESS EGG",
+    "choices": [
+     "PREPARING THE VEGAN EGG MIXTURE",
+     "Vegan Eggless Eggs",
+     "WHAT DID I JUST HEAR",
+     "EGGLESS EGG"
+    ],
+    "end_time": 446.92
+   }
+  ]
+ },
+ {
+  "video_id": 915,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/185.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "How many athletes are visible in the race scene?",
+    "answer": "There are four athletes visible in the race scene.",
+    "choices": [
+     "There are four athletes visible in the race scene.",
+     "There are three athletes visible in the race scene.",
+     "There are five athletes visible in the race scene.",
+     "There are seven athletes visible in the race scene."
+    ],
+    "end_time": 160.59
+   }
+  ]
+ },
+ {
+  "video_id": 689,
+  "video_path": "/data/ovobench/videos/Ego4D/video/8989a6e3-bb75-420e-ac76-cb444b08bdd1.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What is the man doing?",
+    "answer": "The man is climbing the stairs.",
+    "choices": [
+     "The man is touching the plank.",
+     "The man is climbing the stairs.",
+     "The man is writing a letter at his desk.",
+     "The man is jogging through the park."
+    ],
+    "end_time": 58.7
+   }
+  ]
+ },
+ {
+  "video_id": 1236,
+  "video_path": "/data/ovobench/videos/Ego4D/video/9c20c227-5f30-45c3-8c7c-4d556c24eaed.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What action is he performing with the blue checkered cloth?",
+    "answer": "He is folding the cloth.",
+    "choices": [
+     "He is wiping the tabletop with the cloth.",
+     "He is folding the cloth.",
+     "He is covering a basket with the cloth.",
+     "He is tying the cloth around his neck."
+    ],
+    "end_time": 258.97
+   }
+  ]
+ },
+ {
+  "video_id": 617,
+  "video_path": "/data/ovobench/videos/star/3B81O.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What did the person do to the window before washing the dish?",
+    "answer": "Opened.",
+    "choices": [
+     "Opened.",
+     "Sat on.",
+     "Ate.",
+     "Closed."
+    ],
+    "end_time": 13
+   }
+  ]
+ },
+ {
+  "video_id": 1027,
+  "video_path": "/data/ovobench/videos/Ego4D/video/7548cced-9bce-4606-b513-5b019813e1ab.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What type of container holds the liquid?",
+    "answer": "The liquid is held in plastic cups.",
+    "choices": [
+     "The liquid is held in glass bottles.",
+     "The liquid is held in metal cans.",
+     "The liquid is held in ceramic mugs.",
+     "The liquid is held in plastic cups."
+    ],
+    "end_time": 137.37
+   }
+  ]
+ },
+ {
+  "video_id": 289,
+  "video_path": "/data/ovobench/videos/OpenEQA/016-hm3d-nrA1tAA17Yp.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Is there natural light in the room?",
+    "answer": "No, there is no natural light in the room",
+    "choices": [
+     "Yes, there is natural light coming through the windows",
+     "No, there is no natural light in the room"
+    ],
+    "end_time": 94
+   }
+  ]
+ },
+ {
+  "video_id": 1185,
+  "video_path": "/data/ovobench/videos/Ego4D/video/b62fc89b-9bd2-4f79-b0cb-b3895a05f454.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person going to do next?",
+    "answer": "The person is going to grab a container.",
+    "choices": [
+     "The person is going to grab a container.",
+     "The person is going to pick up a pen.",
+     "The person is going to open a window.",
+     "The person is going to make a phone call."
+    ],
+    "end_time": 265.73
+   }
+  ]
+ },
+ {
+  "video_id": 358,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/740a9d13-cf77-4e7d-91b5-a3ebf6d270ec.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "where is my phone?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "on the table",
+     "in the bag",
+     "in the hand"
+    ],
+    "end_time": 396
+   }
+  ]
+ },
+ {
+  "video_id": 1327,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/305.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is written on the jacket of the person sitting on the bed?",
+    "answer": "CARPENTER 361850",
+    "choices": [
+     "CARPENTER 361850",
+     "CARPENTER 316512",
+     "CATERPILLAR 031789",
+     "CATERPILLAR 316920"
+    ],
+    "end_time": 282.92
+   }
+  ]
+ },
+ {
+  "video_id": 821,
+  "video_path": "/data/ovobench/videos/YouTube_Games/fu2ANlxm7i8&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is in front of me?",
+    "answer": "A giant car with many wheels.",
+    "choices": [
+     "A big tree with many green leaves.",
+     "A giant car with many wheels.",
+     "A pool of water.",
+     "A wall made of stones."
+    ],
+    "end_time": 87
+   }
+  ]
+ },
+ {
+  "video_id": 756,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/44.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "How is the person at the base of the tree supporting the climber's movement?",
+    "answer": "The person is supporting the climber by stabilizing their legs.",
+    "choices": [
+     "The person is supporting the climber by spotting them from below.",
+     "The person is supporting the climber by stabilizing their legs.",
+     "The person is supporting the climber by giving verbal guidance.",
+     "The person is supporting the climber by holding the climbing rope."
+    ],
+    "end_time": 869.33
+   }
+  ]
+ },
+ {
+  "video_id": 1266,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/129.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is the person in the white outfit doing?",
+    "answer": "Hiding behind a snowdrift,having a drink.",
+    "choices": [
+     "Lying down on a frozen lake, adjusting the sights on their rifle.",
+     "Standing on top of a snowy hill, peering through binoculars towards the horizon.",
+     "Hiding behind a snowdrift,having a drink.",
+     "Hiding behind a snowdrift, setting up a camera on a tripod."
+    ],
+    "end_time": 193.85
+   }
+  ]
+ },
+ {
+  "video_id": 546,
+  "video_path": "/data/ovobench/videos/youcook2/2heP32bqOV0.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before cut the onion into slices",
+    "answer": "mix paprika and pepper with the meat",
+    "choices": [
+     "mix paprika and pepper with the meat",
+     "add water to the pot",
+     "add oil to a pot",
+     "cook the onions in the pot"
+    ],
+    "end_time": 147
+   }
+  ]
+ },
+ {
+  "video_id": 1101,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/226.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the prominent color of the obstacle on the structure?",
+    "answer": "Red.",
+    "choices": [
+     "Red.",
+     "Blue",
+     "Yellow",
+     "Green"
+    ],
+    "end_time": 943.61
+   }
+  ]
+ },
+ {
+  "video_id": 71,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/1ff34d9f-1c5a-40d8-98ee-8d3cbf48ebc3.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "How much food did I put in the bowl?",
+    "answer": "four spoons",
+    "choices": [
+     "one spoon",
+     "two spoons",
+     "three spoons",
+     "four spoons"
+    ],
+    "end_time": 346
+   }
+  ]
+ },
+ {
+  "video_id": 1202,
+  "video_path": "/data/ovobench/videos/Ego4D/video/08a7fe30-3f6c-42f7-8b92-88df11e59175.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person going to do next?",
+    "answer": "The person is going to wash their hands.",
+    "choices": [
+     "The person is going to make a phone call.",
+     "The person is going to read a book.",
+     "The person is going to wash their hands.",
+     "The person is going to write an email."
+    ],
+    "end_time": 144.57
+   }
+  ]
+ },
+ {
+  "video_id": 302,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/99679e4d-1396-4248-97f4-97c9b0ed5336.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "How many red cups are on the ground?",
+    "answer": "Unable to answer",
+    "choices": [
+     "1",
+     "2",
+     "Unable to answer",
+     "4"
+    ],
+    "end_time": 390
+   }
+  ]
+ },
+ {
+  "video_id": 1356,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/48.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is written on the shirt they are wearing?",
+    "answer": "VIRGIN WHO CAN'T DRIVE",
+    "choices": [
+     "伊之助",
+     "我妻 善逸",
+     "VIRGIN WHO CAN'T DRIVE",
+     "炭治郎"
+    ],
+    "end_time": 296.6
+   }
+  ]
+ },
+ {
+  "video_id": 859,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/242.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is coming out of the barrel at this moment?",
+    "answer": "Smoke.",
+    "choices": [
+     "Smoke.",
+     "Flames",
+     "A swarm of bees",
+     "A stream of water"
+    ],
+    "end_time": 22.04
+   }
+  ]
+ },
+ {
+  "video_id": 768,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/270.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "How many spoons are there on the table?",
+    "answer": "There are seven spoons on the table.",
+    "choices": [
+     "The table has nine spoons on it.",
+     "On the table, there are eight spoons.",
+     "There are five spoons on the table.",
+     "There are seven spoons on the table."
+    ],
+    "end_time": 206.77
+   }
+  ]
+ },
+ {
+  "video_id": 1225,
+  "video_path": "/data/ovobench/videos/Ego4D/video/1b2f1101-b3d9-4be5-bc92-393c983be9b4.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is he doing with his hands above the table?",
+    "answer": "He is placing nuts on the table.",
+    "choices": [
+     "He is stacking coins on the table.",
+     "He is decorating cupcakes on the table.",
+     "He is sorting beads on the table.",
+     "He is placing nuts on the table."
+    ],
+    "end_time": 94.47
+   }
+  ]
+ },
+ {
+  "video_id": 543,
+  "video_path": "/data/ovobench/videos/youcook2/DpuofwnCI8A.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do after add the mashed chick peas and the whole chick peas to the pan and stir",
+    "answer": "garnish with cilantro leaves and stir",
+    "choices": [
+     "garnish with cilantro leaves and stir",
+     "pour oil onto a hot pan",
+     "add grated onion to the pan and stir",
+     "add garlic ginger paste to the pan and stir"
+    ],
+    "end_time": 438
+   }
+  ]
+ },
+ {
+  "video_id": 1105,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/99.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What color is the plant pot located beside the two people on the bench?",
+    "answer": "Black.",
+    "choices": [
+     "Black.",
+     "White.",
+     "Red.",
+     "Blue."
+    ],
+    "end_time": 118.83
+   }
+  ]
+ },
+ {
+  "video_id": 8,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/534d9bf8-bdc5-4236-8dba-dd7b894218d2.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "How many poker cards did I hold pick?",
+    "answer": "five",
+    "choices": [
+     "two",
+     "three",
+     "four",
+     "five",
+     "six"
+    ],
+    "end_time": 7
+   }
+  ]
+ },
+ {
+  "video_id": 1116,
+  "video_path": "/data/ovobench/videos/Ego4D/video/342f509b-4aa9-47f0-8fb2-1efd1f3bdbfa.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person going to do?",
+    "answer": "The person is going to grab a box.",
+    "choices": [
+     "The person is going to pick up a book.",
+     "The person is going to grab a box.",
+     "The person is going to turn off the light.",
+     "The person is going to reach for a pen."
+    ],
+    "end_time": 147.57
+   }
+  ]
+ },
+ {
+  "video_id": 323,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/cf1470f1-9a03-4944-95dd-7f8410bb6cc8.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where is my screwdriver?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "at the lawnmower",
+     "on the red long box",
+     "at the metal bench"
+    ],
+    "end_time": 955
+   }
+  ]
+ },
+ {
+  "video_id": 1402,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/94.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What's the time left on the clock?",
+    "answer": "4.2 seconds",
+    "choices": [
+     "5.1 seconds",
+     "2.9 seconds",
+     "4.2 seconds",
+     "6.3 seconds"
+    ],
+    "end_time": 24.24
+   }
+  ]
+ },
+ {
+  "video_id": 887,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/176.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What type of figure is prominently displayed, and what action is it performing?",
+    "answer": "A princess toy with wings, acting as if it's flying or dancing.",
+    "choices": [
+     "A superhero toy with a cape, acting as if it's flying or dancing.",
+     "A fairy toy with a wand, acting as if it's flying or dancing.",
+     "A knight toy with a sword, acting as if it's flying or dancing.",
+     "A princess toy with wings, acting as if it's flying or dancing."
+    ],
+    "end_time": 153.73
+   }
+  ]
+ },
+ {
+  "video_id": 705,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/42.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "From your perspective, where is the green parrot in relation to the woman's head?",
+    "answer": "The green parrot is perched on the woman's left shoulder.",
+    "choices": [
+     "The green parrot is perched on the woman's left shoulder.",
+     "The green parrot is perched on the woman's right shoulder.",
+     "The green parrot is hovering above the woman's head.",
+     "The green parrot is perched on top of the woman's head."
+    ],
+    "end_time": 854.55
+   }
+  ]
+ },
+ {
+  "video_id": 1279,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/150.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is he doing?",
+    "answer": "He is driving the car.",
+    "choices": [
+     "He is driving the car.",
+     "He is aiming an M416 rifle at the target.",
+     "He is playing the guitar.",
+     "He is cooking in the kitchen."
+    ],
+    "end_time": 77.85
+   }
+  ]
+ },
+ {
+  "video_id": 516,
+  "video_path": "/data/ovobench/videos/cross_task/U8WsB25zQR0.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do after flip bread",
+    "answer": "top toast",
+    "choices": [
+     "put bread in pan",
+     "whisk mixture",
+     "dip bread in mixture",
+     "top toast"
+    ],
+    "end_time": 107.84
+   }
+  ]
+ },
+ {
+  "video_id": 994,
+  "video_path": "/data/ovobench/videos/YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=2.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the color of the fire I'm collecting?",
+    "answer": "Green",
+    "choices": [
+     "Green",
+     "Purple",
+     "Yellow",
+     "Red"
+    ],
+    "end_time": 725
+   }
+  ]
+ },
+ {
+  "video_id": 141,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/755ac5c3-b6cd-42da-ac72-c413d0be986a.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Where did I put the screwdriver?",
+    "answer": "right hand",
+    "choices": [
+     "left hand",
+     "right hand",
+     "in the toolbox",
+     "on the cabinet"
+    ],
+    "end_time": 344
+   }
+  ]
+ },
+ {
+  "video_id": 1169,
+  "video_path": "/data/ovobench/videos/Ego4D/video/779d8772-d716-4db2-883e-831d822e721f.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do?",
+    "answer": "The person is about to take a screw and insert it into a hole to fasten two pieces together using a screwdriver, likely a Phillips head screwdriver as indicated by the tool's design and the type of screw head visible. The process suggests a construction or repair activity, where precision and alignment of the pieces are critical for a secure fit. Ensuring that the screwdriver matches the screw head type is crucial for effective fastening, as it prevents stripping of the screw and ensures a tight fit, which is necessary for the structural integrity of the assembled pieces. ",
+    "choices": [
+     "The person is about to open a can of paint using a flathead screwdriver. This involves inserting the tool under the lid and applying upward pressure to pry it open. Such a task suggests preparations for a painting job, possibly on a wall or furniture, where ensuring that the paint is well-mixed and evenly applied will contribute to a professional finish.",
+     "The person is about to take a screw and insert it into a hole to fasten two pieces together using a screwdriver, likely a Phillips head screwdriver as indicated by the tool's design and the type of screw head visible. The process suggests a construction or repair activity, where precision and alignment of the pieces are critical for a secure fit. Ensuring that the screwdriver matches the screw head type is crucial for effective fastening, as it prevents stripping of the screw and ensures a tight fit, which is necessary for the structural integrity of the assembled pieces. ",
+     "The individual is preparing to lift a wooden plank and position it onto a workbench for sanding. This task involves smoothing the surface of the wood, potentially using sanding paper to lightly buff the imperfections, likely in preparation for painting or varnishing. The focus will be on consistent pressure to maintain a uniform surface texture, which is important for the aesthetic appeal of the final product.",
+     "The individual is about to measure the length of a piece of fabric using a tape measure, ensuring accuracy before cutting. This action implies that the fabric will be used for sewing, where precision is crucial to align patterns and seams properly. Attention to detail during this preparation stage is essential for the completed textile item to have the desired fit and appearance."
+    ],
+    "end_time": 94.33
+   }
+  ]
+ },
+ {
+  "video_id": 445,
+  "video_path": "/data/ovobench/videos/OpenEQA/003-hm3d-c5eTyR3Rxyh.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Where is the cartoon cat?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Its on the wardrobe",
+     "Unable to answer",
+     "Its drawn on the black photo frame",
+     "Its on the bathroom wall"
+    ],
+    "end_time": 12
+   }
+  ]
+ },
+ {
+  "video_id": 1381,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/231.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the text on the screen now?",
+    "answer": "PREPARING THE VEGAN EGG MIXTURE",
+    "choices": [
+     "PREPARING THE VEGAN EGG MIXTURE",
+     "Vegan Eggless Eggs",
+     "WHAT DID I JUST HEAR",
+     "IS THIS EVEN REAL"
+    ],
+    "end_time": 103.92
+   }
+  ]
+ },
+ {
+  "video_id": 908,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/142.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is the object being prepared on the counter in the currently visible scene?",
+    "answer": "Pizza",
+    "choices": [
+     "Pizza",
+     "Sandwich",
+     "Cake",
+     "Salad"
+    ],
+    "end_time": 454.96
+   }
+  ]
+ },
+ {
+  "video_id": 652,
+  "video_path": "/data/ovobench/videos/YouTube_Games/fu2ANlxm7i8&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Which direction am I moving?",
+    "answer": "Move forward while moving down.",
+    "choices": [
+     "Move forward while moving up.",
+     "Move backward while moving up.",
+     "Move backward while moving down.",
+     "Move forward while moving down."
+    ],
+    "end_time": 95
+   }
+  ]
+ },
+ {
+  "video_id": 1290,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/38.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "What is she doing with the blanket?",
+    "answer": "She is folding the blanket.",
+    "choices": [
+     "She is folding the blanket.",
+     "She is spreading the blanket over the bed.",
+     "She is shaking out the blanket to remove dust.",
+     "She is wrapping herself in the blanket."
+    ],
+    "end_time": 904.44
+   }
+  ]
+ },
+ {
+  "video_id": 556,
+  "video_path": "/data/ovobench/videos/youcook2/nz_LHDf0uqE.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do before cut the potato into wedges",
+    "answer": "pour beer into the flour mixture and stir",
+    "choices": [
+     "place the potato wedges into a pan of hot oil",
+     "pour beer into the flour mixture and stir",
+     "dip the fish into the batter and place in the pan of oil",
+     "remove the potatoes from the oil and place on paper towel"
+    ],
+    "end_time": 325
+   }
+  ]
+ },
+ {
+  "video_id": 993,
+  "video_path": "/data/ovobench/videos/YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=1.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What is the color of the dog?",
+    "answer": "Black.",
+    "choices": [
+     "White.",
+     "Black.",
+     "Pink.",
+     "Brown."
+    ],
+    "end_time": 279
+   }
+  ]
+ },
+ {
+  "video_id": 186,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/aa2afb03-41d8-42fc-a111-982d9319f1c4.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "Where was the towel before washing it",
+    "answer": "inside tupperware",
+    "choices": [
+     "on the counter",
+     "on the plate drainer",
+     "inside the cupboard",
+     "inside tupperware"
+    ],
+    "end_time": 419
+   }
+  ]
+ },
+ {
+  "video_id": 1142,
+  "video_path": "/data/ovobench/videos/Ego4D/video/c984e958-2f3a-4260-b155-d59a443350bf.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What activity is the person getting ready for?",
+    "answer": "They are likely preparing to take a bath or shower.",
+    "choices": [
+     "They could be about to start exercising at home.",
+     "They might be setting up for a meditation session.",
+     "They could be getting ready for a skincare routine.",
+     "They are likely preparing to take a bath or shower."
+    ],
+    "end_time": 181.9
+   }
+  ]
+ },
+ {
+  "video_id": 370,
+  "video_path": "/data/ovobench/videos/Ego4D/clips/07cc6e65-df8c-46fb-b4be-b808d777454f.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "Who did I talk to at the garage?",
+    "answer": "Unable to answer",
+    "choices": [
+     "Unable to answer",
+     "a woman wearing a red shirt",
+     "a man wearing a hat",
+     "a woman with a black shirt"
+    ],
+    "end_time": 412
+   }
+  ]
+ },
+ {
+  "video_id": 1393,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/23.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "What is the final score displayed for the match in the result table?",
+    "answer": "2 - 3",
+    "choices": [
+     "3 - 2",
+     "2 - 0",
+     "0 - 2",
+     "2 - 3"
+    ],
+    "end_time": 95.56
+   }
+  ]
+ },
+ {
+  "video_id": 870,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/12.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "What is the child playing with at the table?",
+    "answer": "A musical keyboard toy.",
+    "choices": [
+     "A toy drum set.",
+     "A guitar.",
+     "A football.",
+     "A musical keyboard toy."
+    ],
+    "end_time": 99.88
+   }
+  ]
+ },
+ {
+  "video_id": 653,
+  "video_path": "/data/ovobench/videos/YouTube_Games/fu2ANlxm7i8&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "Which direction the fire is spreading to me?",
+    "answer": "From the front.",
+    "choices": [
+     "From the front.",
+     "From the right.",
+     "From the left.",
+     "From the back."
+    ],
+    "end_time": 130
+   }
+  ]
+ },
+ {
+  "video_id": 1264,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/64.mp4",
+  "task": "ACR",
+  "conversations": [
+   {
+    "question": "How does this player score a goal?",
+    "answer": "He scored with a long shot.",
+    "choices": [
+     "He scored with a long shot.",
+     "He found the net with a header.",
+     "He slotted it home from close range.",
+     "He curled it into the corner."
+    ],
+    "end_time": 135.82
+   }
+  ]
+ },
+ {
+  "video_id": 561,
+  "video_path": "/data/ovobench/videos/youcook2/bY4_F8J8HOM.mp4",
+  "task": "ASI",
+  "conversations": [
+   {
+    "question": "What does the person do after add in the flour and mix and form the dough",
+    "answer": "spray some oil in a bowl and put the dough in",
+    "choices": [
+     "spray some oil in a bowl and put the dough in",
+     "mix flour sugar salt olive oil and the yeast mixture",
+     "dissolve yeast and a little sugar into warm water"
+    ],
+    "end_time": 159
+   }
+  ]
+ },
+ {
+  "video_id": 1019,
+  "video_path": "/data/ovobench/videos/Ego4D/video/c984e958-2f3a-4260-b155-d59a443350bf.mp4",
+  "task": "ATR",
+  "conversations": [
+   {
+    "question": "What color is the object in your hand?",
+    "answer": "The object is transparent.",
+    "choices": [
+     "The object is opaque.",
+     "The object is white.",
+     "The object is translucent.",
+     "The object is transparent."
+    ],
+    "end_time": 156.5
+   }
+  ]
+ },
+ {
+  "video_id": 262,
+  "video_path": "/data/ovobench/videos/OpenEQA/000-hm3d-BFRyYbPCCPE.mp4",
+  "task": "EPM",
+  "conversations": [
+   {
+    "question": "What should I do to cool down?",
+    "answer": "Turn on the AC unit",
+    "choices": [
+     "Open the window",
+     "Turn on the heater",
+     "Turn on the AC unit",
+     "Turn on the fan"
+    ],
+    "end_time": 98
+   }
+  ]
+ },
+ {
+  "video_id": 1203,
+  "video_path": "/data/ovobench/videos/Ego4D/video/08a7fe30-3f6c-42f7-8b92-88df11e59175.mp4",
+  "task": "FPD",
+  "conversations": [
+   {
+    "question": "What is this person about to do with the object in their hand?",
+    "answer": "The person is about to use a knife to cut.",
+    "choices": [
+     "The person is about to swing a bat to hit a ball.",
+     "The person is about to use a screwdriver to tighten a screw.",
+     "The person is about to use a knife to cut.",
+     "The person is about to light a match to start a fire."
+    ],
+    "end_time": 194.13
+   }
+  ]
+ },
+ {
+  "video_id": 428,
+  "video_path": "/data/ovobench/videos/OpenEQA/032-hm3d-6s7QHgap2fW.mp4",
+  "task": "HLD",
+  "conversations": [
+   {
+    "question": "is the chair in the above floor pushed in or placed out?",
+    "answer": "Unable to answer",
+    "choices": [
+     "The chair is placed out.",
+     "Unable to answer"
+    ],
+    "end_time": 6
+   }
+  ]
+ },
+ {
+  "video_id": 1338,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/122.mp4",
+  "task": "OCR",
+  "conversations": [
+   {
+    "question": "Which player is right in front?",
+    "answer": "ScrapMan",
+    "choices": [
+     "ForgePhantom",
+     "Yzuei",
+     "Patches",
+     "ScrapMan"
+    ],
+    "end_time": 873.78
+   }
+  ]
+ },
+ {
+  "video_id": 841,
+  "video_path": "/data/ovobench/videos/YouTube_Games/m-7k8KfT9s8&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=8.mp4",
+  "task": "OJR",
+  "conversations": [
+   {
+    "question": "Who am I talking to?",
+    "answer": "A woman with a silver veil.",
+    "choices": [
+     "A woman with a silver veil.",
+     "A woman with a silver mask.",
+     "A man with a golden mask.",
+     "A woman with a golden mask."
+    ],
+    "end_time": 6
+   }
+  ]
+ },
+ {
+  "video_id": 718,
+  "video_path": "/data/ovobench/videos/AutoEvalMetaData/326.mp4",
+  "task": "STU",
+  "conversations": [
+   {
+    "question": "What direction is the man facing?",
+    "answer": "The man is facing the cabinet.",
+    "choices": [
+     "The man is facing the center of the room.",
+     "The man is facing the cabinet.",
+     "The man is facing the ipad.",
+     "The man is facing mirror."
+    ],
+    "end_time": 25.44
+   }
+  ]
+ }
+]
